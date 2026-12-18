@@ -1,6 +1,8 @@
 // Offline režim. Kód a data: nejdřív síť, při výpadku mezipaměť.
 // Fotky, knihovny a písmo: nejdřív mezipaměť. Mapové dlaždice: mezipaměť s horním limitem.
 // Zvuk se neukládá: přehrávač posílá dotazy na rozsah (Range) a ty mezipaměť neumí.
+// GitHub Pages posílá soubory s platností 10 minut. Kód a data se proto vždy ověřují
+// u serveru (cache: no-cache), jinak by se nová verze objevila až po té době.
 
 const VERZE = "rakovnicko-1";
 const APLIKACE = `${VERZE}-aplikace`;
@@ -27,7 +29,11 @@ const ZAKLAD = [
 ];
 
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(APLIKACE).then((c) => c.addAll(ZAKLAD)).then(() => self.skipWaiting()));
+  e.waitUntil(
+    caches.open(APLIKACE)
+      .then((c) => c.addAll(ZAKLAD.map((u) => new Request(u, { cache: "reload" }))))
+      .then(() => self.skipWaiting())
+  );
 });
 
 self.addEventListener("activate", (e) => {
@@ -41,7 +47,7 @@ self.addEventListener("activate", (e) => {
 async function nejdrivSit(pozadavek) {
   const cache = await caches.open(APLIKACE);
   try {
-    const odpoved = await fetch(pozadavek);
+    const odpoved = await fetch(pozadavek.url, { cache: "no-cache" });
     if (odpoved.ok) cache.put(pozadavek, odpoved.clone());
     return odpoved;
   } catch (chyba) {
