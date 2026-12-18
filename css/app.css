@@ -227,6 +227,25 @@ html[data-panel="cely"] .mapa-tl, html[data-panel="cely"] .maplibregl-ctrl-top-r
 .posuvnik { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding-bottom: calc(28px + var(--dolni)); }
 .detail-foto { position: relative; margin: 2px 12px 0; border-radius: 16px; overflow: hidden; aspect-ratio: 3 / 2; background: var(--papir); }
 .detail-foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.srovnani-obal { margin: 0; }
+.detail-foto.srovnani { aspect-ratio: var(--ar); touch-action: pan-y; user-select: none; -webkit-user-select: none; cursor: ew-resize; background: #1d222b; }
+.srovnani img { position: absolute; inset: 0; object-position: 50% 0; pointer-events: none; -webkit-user-drag: none; }
+.srovnani .sr-kdysi { clip-path: inset(0 calc(100% - var(--p)) 0 0); }
+.sr-cara { position: absolute; top: 0; bottom: 0; left: var(--p); width: 3px; margin-left: -1.5px; background: #fff; box-shadow: 0 0 0 1px rgb(0 0 0 / 0.2); pointer-events: none; }
+.sr-jezdec {
+  position: absolute; top: 50%; left: var(--p); width: 46px; height: 46px; margin: -23px 0 0 -23px; border-radius: 50%;
+  background: #fff; color: var(--inkoust); display: grid; place-items: center; box-shadow: 0 2px 10px rgb(0 0 0 / 0.35); cursor: grab;
+}
+.sr-jezdec svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.sr-jezdec:focus-visible { outline: 3px solid var(--kobalt); outline-offset: 3px; }
+.sr-stitek {
+  position: absolute; bottom: 10px; padding: 3px 10px; border-radius: 999px; background: rgb(17 21 28 / 0.72); color: #fff;
+  font-size: 13px; font-weight: 600; pointer-events: none; transition: opacity 0.2s;
+}
+.sr-stitek.vlevo { left: 10px; }
+.sr-stitek.vpravo { right: 10px; }
+.sr-obdobi { margin: 8px 18px 0; font-size: 13.5px; line-height: 1.45; color: var(--inkoust-2); }
+.sr-obdobi strong { font-weight: 600; color: var(--inkoust); }
 .kulate {
   position: absolute; top: 10px; width: 40px; height: 40px; border-radius: 50%; border: 0; cursor: pointer;
   background: rgb(255 255 255 / 0.92); color: var(--inkoust); display: grid; place-items: center;
@@ -372,5 +391,6 @@ html[data-panel="cely"] .mapa-tl, html[data-panel="cely"] .maplibregl-ctrl-top-r
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .sr-stitek { transition: none; }
   *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
 }

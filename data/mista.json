@@ -107,7 +107,26 @@
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/pamatky-1/",
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/rakovnicka-11/namesti/"
-   ]
+   ],
+   "kdysi": {
+    "soubor": "radnice",
+    "w": 1300,
+    "h": 1996,
+    "obdobi": {
+     "cs": "AI rekonstrukce podoby radnice v 18. století",
+     "en": "AI reconstruction of the town hall as it may have looked in the 18th century"
+    },
+    "stary": {
+     "autor": "Jiří Petrbok za pomocí AI"
+    },
+    "dnes": {
+     "autor": "Michielverbeek",
+     "rok": "2022",
+     "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovnik,_stadhuis_Dm35820-2-2712_IMG_2774_2022-08-02_19.23.jpg",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.cs"
+    }
+   }
   },
   {
    "id": "mariansky-sloup",
@@ -168,6 +187,28 @@
     "cs": {
      "soubor": "media/audio/kostel-sv-bartolomeje.mp3",
      "delka": 39
+    }
+   },
+   "kdysi": {
+    "soubor": "kostel-sv-bartolomeje",
+    "w": 1200,
+    "h": 796,
+    "obdobi": {
+     "cs": "kresba Karla Liebschera kolem roku 1900, pohled přes náměstí",
+     "en": "drawing by Karel Liebscher from around 1900, view across the square"
+    },
+    "stary": {
+     "autor": "Karel Liebscher, sbírka Rabasovy galerie",
+     "rok": "kolem 1900",
+     "zdroj": "https://commons.wikimedia.org/wiki/File:Liebscher,_Karel_-_Rakovn%C3%ADk,_n%C3%A1m%C4%9Bst%C3%AD_(1900).jpg",
+     "licence": "volné dílo"
+    },
+    "dnes": {
+     "autor": "ŠJů",
+     "rok": "2021",
+     "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Husovo_n%C3%A1m%C4%9Bst%C3%AD,_mari%C3%A1nsk%C3%BD_sloup_a_kostel.jpg",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/deed.cs"
     }
    }
   },
@@ -258,6 +299,25 @@
     "cs": {
      "soubor": "media/audio/prazska-brana.mp3",
      "delka": 32
+    }
+   },
+   "kdysi": {
+    "soubor": "prazska-brana",
+    "w": 1600,
+    "h": 1232,
+    "obdobi": {
+     "cs": "AI rekonstrukce podoby brány v 16. až 17. století",
+     "en": "AI reconstruction of the gate as it may have looked in the 16th–17th century"
+    },
+    "stary": {
+     "autor": "Jiří Petrbok za pomocí AI"
+    },
+    "dnes": {
+     "autor": "ŠJů",
+     "rok": "2021",
+     "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Tyr%C5%A1ova,_muzeum_a_Pra%C5%BEsk%C3%A1_br%C3%A1na.jpg",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/deed.cs"
     }
    }
   },
@@ -377,6 +437,28 @@
      "soubor": "media/audio/vysoka-brana.mp3",
      "delka": 32
     }
+   },
+   "kdysi": {
+    "soubor": "vysoka-brana",
+    "w": 1000,
+    "h": 1837,
+    "obdobi": {
+     "cs": "fotografie kolem roku 1927",
+     "en": "photograph from around 1927"
+    },
+    "stary": {
+     "autor": "neznámý autor, sbírka Riksantikvarieämbetet",
+     "rok": "kolem 1927",
+     "zdroj": "https://commons.wikimedia.org/wiki/File:High_Gate_in_Rakovn%C3%ADk,_Bohemia,_the_Czech_Republic_(4562655187).jpg",
+     "licence": "volné dílo"
+    },
+    "dnes": {
+     "autor": "Milan Zahn",
+     "rok": "2014",
+     "zdroj": "https://commons.wikimedia.org/wiki/File:Vysok%C3%A1_br%C3%A1na_01.JPG",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.cs"
+    }
    }
   },
   {
@@ -489,7 +571,29 @@
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/rakovnicka-11/sokolovna/",
     "https://cs.wikipedia.org/wiki/Sokolovna_v_Rakovníku"
-   ]
+   ],
+   "kdysi": {
+    "soubor": "sokolovna",
+    "w": 1200,
+    "h": 760,
+    "obdobi": {
+     "cs": "fotografie z roku 1926, dvanáct let po otevření",
+     "en": "photograph from 1926, twelve years after the opening"
+    },
+    "stary": {
+     "autor": "neznámý autor, The Central European Observer",
+     "rok": "1926",
+     "zdroj": "https://commons.wikimedia.org/wiki/File:Sokol_gymnastic_hall_at_Rakovn%C3%ADk.jpg",
+     "licence": "volné dílo"
+    },
+    "dnes": {
+     "autor": "ŠJů",
+     "rok": "2021",
+     "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Tyr%C5%A1ova_%C4%8Dp._733,_sokolovna.jpg",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/deed.cs"
+    }
+   }
   },
   {
    "id": "tylovo-divadlo",

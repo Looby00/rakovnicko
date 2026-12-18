@@ -647,13 +647,12 @@ function vykresliDetail(m) {
   if (m.id === "start") return vykresliStart(m);
   const kat = stav.data.kategorie[m.kat];
   const f = m.foto;
-  const licence = f.licenceUrl ? `<a href="${f.licenceUrl}" target="_blank" rel="noopener">${esc(f.licence)}</a>` : esc(f.licence);
   const zdroje = m.zdroje.map((u) => `<a href="${u}" target="_blank" rel="noopener">${esc(nazevZdroje(u))}</a>`).join(", ");
   $("#pohled-detail").innerHTML = `<article class="posuvnik" aria-labelledby="detail-nazev">
-    <div class="detail-foto">
+    ${m.kdysi ? srovnaniHtml(m) : `<div class="detail-foto">
       <img src="media/foto/${f.soubor}.webp" alt="${esc(z(m.nazev))}" decoding="async">
-      <button class="kulate vlevo" type="button" data-akce="zpet" aria-label="${esc(t("zpet"))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg></button>
-    </div>
+      ${zpetHtml()}
+    </div>`}
     <div class="detail-telo">
       <h2 id="detail-nazev" tabindex="-1">${esc(z(m.nazev))}</h2>
       <ul class="stitky">
@@ -666,10 +665,116 @@ function vykresliDetail(m) {
         <a class="tlacitko hlavni" href="${navigaceUrl(m)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 20 4l-7.5 16-1.8-6.7z"/></svg>${esc(t("navigovat"))}</a>
         <button class="tlacitko" type="button" data-akce="na-mape">${esc(t("naMape"))}</button>
       </div>
-      <p class="zdroj">${esc(t("foto"))}: <a href="${f.zdroj}" target="_blank" rel="noopener">${esc(f.autor)}</a>, ${licence}, Wikimedia Commons. ${esc(t("zdroje"))}: ${zdroje}.</p>
+      <p class="zdroj">${m.kdysi ? kreditySrovnani(m.kdysi) : `${esc(t("foto"))}: ${odkazAutora(f)}, ${licenceHtml(f)}, Wikimedia Commons.`} ${esc(t("zdroje"))}: ${zdroje}.</p>
     </div>
   </article>`;
+  if (m.kdysi) zalozSrovnani($("#pohled-detail .srovnani"));
   aktualizujPrehravac();
+}
+
+// ---------- kdysi a dnes ----------
+
+function zpetHtml() {
+  return `<button class="kulate vlevo" type="button" data-akce="zpet" aria-label="${esc(t("zpet"))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg></button>`;
+}
+
+function licenceHtml(f) {
+  if (!f.licence) return "";
+  return f.licenceUrl ? `<a href="${f.licenceUrl}" target="_blank" rel="noopener">${esc(f.licence)}</a>` : esc(f.licence);
+}
+
+function odkazAutora(f) {
+  return f.zdroj ? `<a href="${f.zdroj}" target="_blank" rel="noopener">${esc(f.autor)}</a>` : esc(f.autor);
+}
+
+function kreditySrovnani(k) {
+  const stary = [odkazAutora(k.stary), k.stary.rok, licenceHtml(k.stary)].filter(Boolean).join(", ");
+  const dnes = [odkazAutora(k.dnes), k.dnes.rok, licenceHtml(k.dnes), "Wikimedia Commons"].filter(Boolean).join(", ");
+  return `${esc(t("historickySnimek"))}: ${stary}. ${esc(t("dnesniSnimek"))}: ${dnes}.`;
+}
+
+function srovnaniHtml(m) {
+  const k = m.kdysi;
+  // Vysoké snímky (radnice, Vysoká brána) by v panelu zabraly celou výšku, proto nejvýš 7 : 10, ořízne se spodek.
+  const pomer = Math.max(k.w / k.h, 0.7);
+  const nazev = esc(z(m.nazev));
+  return `<figure class="srovnani-obal">
+    <div class="detail-foto srovnani" style="--ar:${pomer.toFixed(4)};--p:50%">
+      <img class="sr-dnes" src="media/kdysi/${k.soubor}-dnes.webp" alt="${nazev}, ${esc(t("dnes").toLowerCase())} (${esc(k.dnes.rok)})" decoding="async" draggable="false">
+      <img class="sr-kdysi" src="media/kdysi/${k.soubor}-kdysi.webp" alt="${nazev}, ${esc(z(k.obdobi))}" decoding="async" draggable="false">
+      <div class="sr-cara" aria-hidden="true"></div>
+      <div class="sr-jezdec" role="slider" tabindex="0" aria-label="${esc(t("srovnani"))}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="${esc(t("srovnaniHodnota", 50))}">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg>
+      </div>
+      <span class="sr-stitek vlevo">${esc(t("kdysi"))}</span>
+      <span class="sr-stitek vpravo">${esc(t("dnes"))} · ${esc(k.dnes.rok)}</span>
+      ${zpetHtml()}
+    </div>
+    <figcaption class="sr-obdobi"><strong>${esc(t("historickySnimek"))}:</strong> ${esc(z(k.obdobi))}</figcaption>
+  </figure>`;
+}
+
+function zalozSrovnani(sr) {
+  if (!sr) return;
+  const jezdec = sr.querySelector(".sr-jezdec");
+  const [stL, stP] = sr.querySelectorAll(".sr-stitek");
+  const klidne = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let p = 50, animace = 0, tah = null;
+  const nastav = (v) => {
+    p = Math.max(0, Math.min(100, v));
+    sr.style.setProperty("--p", `${p}%`);
+    const r = Math.round(p);
+    jezdec.setAttribute("aria-valuenow", r);
+    jezdec.setAttribute("aria-valuetext", t("srovnaniHodnota", r));
+    stL.style.opacity = p > 18 ? 1 : 0;
+    stP.style.opacity = p < 82 ? 1 : 0;
+  };
+  const jed = (cil, ms = 300) => {
+    cancelAnimationFrame(animace);
+    if (klidne) return nastav(cil);
+    const od = p, t0 = performance.now();
+    const krok = (ted) => {
+      const k = Math.min(1, (ted - t0) / ms), e = k < 0.5 ? 2 * k * k : 1 - ((2 - 2 * k) ** 2) / 2;
+      nastav(od + (cil - od) * e);
+      if (k < 1) animace = requestAnimationFrame(krok);
+    };
+    animace = requestAnimationFrame(krok);
+  };
+  const zX = (x) => { const r = sr.getBoundingClientRect(); return ((x - r.left) / r.width) * 100; };
+  sr.addEventListener("pointerdown", (e) => {
+    if (e.target.closest("button") || (e.pointerType === "mouse" && e.button !== 0)) return;
+    cancelAnimationFrame(animace);
+    tah = { id: e.pointerId, x: e.clientX, y: e.clientY, aktivni: e.pointerType !== "touch" };
+    if (tah.aktivni) { sr.setPointerCapture(e.pointerId); nastav(zX(e.clientX)); }
+  });
+  sr.addEventListener("pointermove", (e) => {
+    if (!tah || tah.id !== e.pointerId) return;
+    if (!tah.aktivni) {
+      // Na dotyku rozhodne směr: vodorovně posuvník, svisle se stránka posouvá dál.
+      const dx = Math.abs(e.clientX - tah.x), dy = Math.abs(e.clientY - tah.y);
+      if (dx < 6 && dy < 6) return;
+      if (dy > dx) { tah = null; return; }
+      tah.aktivni = true;
+      sr.setPointerCapture(e.pointerId);
+    }
+    nastav(zX(e.clientX));
+  });
+  const konec = (e) => {
+    if (!tah || tah.id !== e.pointerId) return;
+    if (!tah.aktivni && e.type === "pointerup") jed(zX(e.clientX));
+    tah = null;
+  };
+  sr.addEventListener("pointerup", konec);
+  sr.addEventListener("pointercancel", konec);
+  jezdec.addEventListener("keydown", (e) => {
+    const s = e.shiftKey ? 10 : 2;
+    const cil = { ArrowLeft: p - s, ArrowDown: p - s, ArrowRight: p + s, ArrowUp: p + s, PageDown: p - 10, PageUp: p + 10, Home: 0, End: 100 }[e.key];
+    if (cil === undefined) return;
+    e.preventDefault();
+    cancelAnimationFrame(animace);
+    nastav(cil);
+  });
+  nastav(50);
 }
 
 function zpet() {
@@ -905,7 +1010,7 @@ function otevriInfo() {
 }
 
 function vykresliInfo() {
-  const fotky = stav.mista.map((m) => `<li>${esc(z(m.nazev))}: <a href="${m.foto.zdroj}" target="_blank" rel="noopener">${esc(m.foto.autor)}</a>, ${esc(m.foto.licence)}</li>`).join("");
+  const fotky = stav.mista.map((m) => `<li>${esc(z(m.nazev))}: <a href="${m.foto.zdroj}" target="_blank" rel="noopener">${esc(m.foto.autor)}</a>, ${esc(m.foto.licence)}${m.kdysi ? `; ${kreditySrovnani(m.kdysi)}` : ""}</li>`).join("");
   $("#pohled-info").innerHTML = `<div class="posuvnik"><div class="info">
     <button class="tlacitko" type="button" data-akce="zpet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg>${esc(t("zpet"))}</button>
     <h2 id="info-nazev" tabindex="-1">${esc(t("oAplikaciNadpis"))}</h2>
