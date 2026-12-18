@@ -1,0 +1,3 @@
+Literata (TypeTogether), verze z Google Fonts v40.
+Licence: SIL Open Font License 1.1, https://openfontlicense.org
+Zdroj: https://github.com/googlefonts/literata

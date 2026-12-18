@@ -1,0 +1,17 @@
+{
+  "name": "Rakovnicko",
+  "short_name": "Rakovnicko",
+  "description": "Průvodce po Rakovníku a okolí: mapa zajímavých míst a okruhy pěšky i na kole.",
+  "lang": "cs",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F1F2EE",
+  "theme_color": "#F1F2EE",
+  "icons": [
+    { "src": "img/ikona-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "img/ikona-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "img/ikona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "img/ikona.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

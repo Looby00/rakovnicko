@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Rakovnicko</title>
+  <meta name="description" content="Průvodce po Rakovníku a okolí: mapa zajímavých míst a okruhy pěšky i na kole.">
+  <meta name="theme-color" content="#F1F2EE">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="img/ikona.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/ikona-180.png">
+  <link rel="preload" href="fonts/literata-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/literata-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="lib/maplibre/maplibre-gl.css">
+  <link rel="stylesheet" href="css/app.css">
+  <script src="lib/maplibre/maplibre-gl.js" defer></script>
+  <script src="js/app.js" type="module"></script>
+</head>
+<body>
+  <a class="preskocit" href="#panel" data-t="preskocit">Přeskočit na seznam míst</a>
+
+  <header class="lista">
+    <a class="znak" href="./" aria-label="Rakovnicko, úvod">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><use href="#brana"/></svg>
+      <span>Rakovnicko</span>
+    </a>
+    <div class="lista-akce">
+      <button class="lista-tl" id="o-aplikaci" type="button" data-t="oAplikaci">O aplikaci</button>
+      <div class="jazyky" role="group" aria-label="Jazyk / Language">
+        <button type="button" data-jazyk="cs" aria-pressed="true">CZ</button>
+        <button type="button" data-jazyk="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div id="mapa" class="mapa" role="application" aria-label="Mapa zajímavých míst"></div>
+    <button class="mapa-tl poloha" id="poloha" type="button" aria-label="Ukázat moji polohu" data-t-label="mojePoloha">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="7.5" fill="none"/></svg>
+    </button>
+
+    <section id="panel" class="panel" data-poloha="pul" aria-label="Místa a okruhy" tabindex="-1">
+      <div class="panel-uchyt" id="uchyt">
+        <button type="button" class="uchyt" id="uchyt-tl" aria-label="Zvětšit panel" data-t-label="zvetsitPanel"><span></span></button>
+      </div>
+
+      <div class="pohled" id="pohled-hlavni">
+        <div class="zalozky" role="tablist" aria-label="Části průvodce">
+          <button role="tab" id="tab-mista" aria-controls="karta-mista" aria-selected="true" data-t="mista">Místa</button>
+          <button role="tab" id="tab-okruhy" aria-controls="karta-okruhy" aria-selected="false" tabindex="-1" data-t="okruhy">Okruhy</button>
+        </div>
+
+        <div class="karta" id="karta-mista" role="tabpanel" aria-labelledby="tab-mista">
+          <div class="oblasti" role="radiogroup" aria-label="Oblast">
+            <button type="button" role="radio" aria-checked="true" data-oblast="mesto"><span data-t="vRakovniku">V Rakovníku</span> <span class="pocet"></span></button>
+            <button type="button" role="radio" aria-checked="false" data-oblast="okoli"><span data-t="naRakovnicku">Na Rakovnicku</span> <span class="pocet"></span></button>
+          </div>
+          <div class="filtry" id="filtry" role="group" aria-label="Kategorie"></div>
+          <ul class="seznam" id="seznam"></ul>
+        </div>
+
+        <div class="karta" id="karta-okruhy" role="tabpanel" aria-labelledby="tab-okruhy" hidden>
+          <p class="uvod-okruhy" data-t="okruhyUvod">Okruh začíná a končí u informačního centra na Husově náměstí. Vyberte, jak a jak daleko chcete jít.</p>
+          <div class="rezimy" role="radiogroup" aria-label="Způsob">
+            <button type="button" role="radio" aria-checked="true" data-rezim="pesky">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="13" cy="4" r="2"/><path d="M10.5 21l1.6-6.2L10 12.5V8.7l-2.6 1.6L6.5 14M12.1 14.8l2.4 2.3.9 3.9M10 8.7l3.4-1.4 1.8 3.4 2.8 1.3"/></svg>
+              <span data-t="pesky">Pěšky</span>
+            </button>
+            <button type="button" role="radio" aria-checked="false" data-rezim="kolo">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="16.5" r="3.5"/><circle cx="18.5" cy="16.5" r="3.5"/><path d="M5.5 16.5l3.8-7h6.2l3 7M9.3 9.5l3.2 7 3-7M8 7h3M14.5 6.5h2.5l-1.5 3"/></svg>
+              <span data-t="naKole">Na kole</span>
+            </button>
+          </div>
+          <div class="urovne" id="urovne" role="radiogroup" aria-label="Délka okruhu"></div>
+          <div class="vysledek" id="vysledek"></div>
+          <p class="skryte" id="hlaseni" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="pohled" id="pohled-detail" hidden></div>
+      <div class="pohled" id="pohled-pruvodce" hidden></div>
+      <div class="pohled" id="pohled-info" hidden></div>
+    </section>
+  </main>
+
+  <audio id="audio" preload="none"></audio>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="brana" viewBox="0 0 64 64">
+        <rect width="64" height="64" rx="15" fill="#2546A8"/>
+        <path fill="#fff" fill-rule="evenodd" d="M25 54V27.5h14V54h-4.6v-6.4a2.4 2.4 0 0 0-4.8 0V54zM22.5 23.5h19v4h-19zM23.5 23.5 32 9l8.5 14.5zM20.3 23.5l1.7-6 1.7 6zM40.3 23.5l1.7-6 1.7 6zM30.8 33h2.4v4h-2.4z"/>
+      </symbol>
+      <symbol id="i-pamatky" viewBox="0 0 24 24"><path d="M5 21V9.5L12 4l7 5.5V21h-4.5v-4.8a2.5 2.5 0 0 0-5 0V21z"/></symbol>
+      <symbol id="i-sakralni" viewBox="0 0 24 24"><path d="M10.6 2.5h2.8v4.8h4.8v2.8h-4.8v11.4h-2.8V10.1H5.8V7.3h4.8z"/></symbol>
+      <symbol id="i-muzea" viewBox="0 0 24 24"><path d="M2.5 9 12 3.5 21.5 9v1.5h-19zM4.5 12h2.6v6.5H4.5zm4.4 0h2.6v6.5H8.9zm4.4 0h2.6v6.5h-2.6zm4.4 0h2.6v6.5h-2.6zM2.5 19.5h19V22h-19z"/></symbol>
+      <symbol id="i-hrady" viewBox="0 0 24 24"><path d="M3.5 21V7.5h3v2.3h2.4V7.5h3v2.3h0V7.5h3v2.3h2.4V7.5h3V21h-6.2v-4.2a2.1 2.1 0 0 0-4.2 0V21z"/></symbol>
+      <symbol id="i-priroda" viewBox="0 0 24 24"><path d="M1.8 20.5 9 8.2l4.1 7 2.3-3.8 6.8 9.1z"/></symbol>
+      <symbol id="i-pivo-vlaky" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M4.5 5.5h11v3h1.8a3.2 3.2 0 0 1 3.2 3.2v3.1a3.2 3.2 0 0 1-3.2 3.2h-1.8v2.5h-11zm11 5.2v5.1h1.6a1.2 1.2 0 0 0 1.2-1.2v-2.7a1.2 1.2 0 0 0-1.2-1.2z"/></symbol>
+      <symbol id="i-vlak" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M6 3.5h12a2 2 0 0 1 2 2v10.5a2.5 2.5 0 0 1-2.5 2.5l2 2.5H17l-2-2.5H9l-2 2.5H4.5l2-2.5A2.5 2.5 0 0 1 4 16V5.5a2 2 0 0 1 2-2zm.5 3V11h11V6.5zm1.8 7.2a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8zm7.4 0a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></symbol>
+      <symbol id="i-start" viewBox="0 0 24 24"><path d="M10.4 10h3.2v10h-3.2zM12 3.6a2.1 2.1 0 1 1 0 4.2 2.1 2.1 0 0 1 0-4.2z"/></symbol>
+      <symbol id="i-sluchatka" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="5" height="7" rx="2"/><rect x="16" y="14" width="5" height="7" rx="2"/></symbol>
+    </defs>
+  </svg>
+</body>
+</html>

@@ -1,0 +1,1224 @@
+{
+ "verze": 1,
+ "start": {
+  "id": "start",
+  "lat": 50.10417,
+  "lon": 13.7324,
+  "nazev": {
+   "cs": "Informační centrum",
+   "en": "Information centre"
+  },
+  "adresa": "Husovo náměstí 167, vchod ze Žižkova náměstí",
+  "text": {
+   "cs": "Trasy začínají u Městského informačního centra na Husově náměstí 167, vchod je ze Žižkova náměstí. Otevřeno je ve všední dny od 9 do 17 hodin. O víkendu poradí pobočka v roubence Lechnýřovna, která má otevřeno každý den od 10 do 12 a od 13 do 17 hodin.",
+   "en": "Routes start at the Town Information Centre, Husovo náměstí 167, entered from Žižkovo náměstí. It is open on weekdays from 9 am to 5 pm. At weekends, ask at its branch in the Lechnýřovna log house, open daily from 10 am to noon and from 1 pm to 5 pm."
+  }
+ },
+ "kategorie": {
+  "pamatky": {
+   "cs": "Památky",
+   "en": "Landmarks",
+   "barva": "#2546A8"
+  },
+  "sakralni": {
+   "cs": "Kostely a hřbitovy",
+   "en": "Churches and cemeteries",
+   "barva": "#9E2B3A"
+  },
+  "muzea": {
+   "cs": "Muzea a galerie",
+   "en": "Museums and galleries",
+   "barva": "#1D7A78"
+  },
+  "hrady": {
+   "cs": "Hrady a zámky",
+   "en": "Castles and chateaux",
+   "barva": "#5B4B8A"
+  },
+  "priroda": {
+   "cs": "Příroda a rozhledny",
+   "en": "Nature and lookouts",
+   "barva": "#4F7A3A"
+  },
+  "pivo-vlaky": {
+   "cs": "Pivo a železnice",
+   "en": "Beer and railways",
+   "barva": "#B07514"
+  }
+ },
+ "mista": [
+  {
+   "id": "husovo-namesti",
+   "oblast": "mesto",
+   "kat": "pamatky",
+   "lat": 50.10447,
+   "lon": 13.72935,
+   "vaha": 3,
+   "zastavka": 8,
+   "nazev": {
+    "cs": "Husovo náměstí",
+    "en": "Hus Square"
+   },
+   "text": {
+    "cs": "Rakovnické náměstí měří zhruba 390 metrů na délku a jen 50 na šířku, takže patří k největším v Česku. Tak prostorná náměstí jsou pro zdejší kraj typická. Města a vsi v královském loveckém hvozdu kolem Křivoklátu se ve 13. století zakládaly s velkorysým půdorysem a náměstí v nedaleké Kněževsi je dokonce větší než pražské Václavské. Všimněte si fasád z keramiky místní šamotky: dům Slavia (čp. 53) má červené obkladačky z roku 1910, dům čp. 116 bílý RAKODUR z roku 1936. Černé leštěné průčelí bývalé Spořitelny rakovnické navrhl v roce 1934 architekt F. A. Libra.",
+    "en": "Rakovník's main square is about 390 metres long and only 50 metres wide, which makes it one of the largest in the Czech Republic. Squares this spacious are typical of the area: towns and villages in the royal hunting forest around Křivoklát were laid out in the 13th century on a generous plan, and the square in nearby Kněževes is even bigger than Wenceslas Square in Prague. Look out for façades clad in ceramics from the local factory. The Slavia house (No. 53) has red tiles from 1910, house No. 116 white RAKODUR tiles from 1936. The polished black front of the former Rakovník Savings Bank was designed in 1934 by the architect F. A. Libra."
+   },
+   "foto": {
+    "soubor": "husovo-namesti",
+    "autor": "SchiDD",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovnik-Ring-1.jpg"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/rakovnicka-11/namesti/",
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/pamatky-1/"
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/husovo-namesti.mp3",
+     "delka": 47
+    }
+   }
+  },
+  {
+   "id": "radnice",
+   "oblast": "mesto",
+   "kat": "pamatky",
+   "lat": 50.10419,
+   "lon": 13.7287,
+   "vaha": 2,
+   "zastavka": 4,
+   "nazev": {
+    "cs": "Radnice",
+    "en": "Town hall"
+   },
+   "text": {
+    "cs": "Radnice stojí na jižní straně náměstí. Barokní budova vznikla v letech 1734 až 1738, dnešní podobu dostala ve 20. století. Na budově je pamětní deska Sixta z Ottersdorfu, rakovnického rodáka a kronikáře stavovského povstání v letech 1547 a 1548. Klenby uvnitř zdobí štuky a fresky.",
+    "en": "The town hall stands on the south side of the square. The Baroque building dates from 1734 to 1738 and took on its present appearance in the 20th century. A plaque on the building honours Sixt of Ottersdorf, a native of Rakovník and chronicler of the Estates' uprising of 1547 and 1548. Inside, the vaults are decorated with stucco and frescoes."
+   },
+   "foto": {
+    "soubor": "radnice",
+    "autor": "Jan Sokol",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Rak_radnice_DSCN1397.JPG"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/pamatky-1/",
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/rakovnicka-11/namesti/"
+   ]
+  },
+  {
+   "id": "mariansky-sloup",
+   "oblast": "mesto",
+   "kat": "sakralni",
+   "lat": 50.10403,
+   "lon": 13.7311,
+   "vaha": 2,
+   "zastavka": 3,
+   "nazev": {
+    "cs": "Mariánský sloup",
+    "en": "Marian column"
+   },
+   "text": {
+    "cs": "Barokní sousoší z roku 1749 stojí ve východní části náměstí. Sloup nese sochu Panny Marie, kolem stojí svatý Václav, Vít, Prokop a Vojtěch a na západní straně je znak města. Zhotovil ho Kryštof Knopf podle nákresu Václava Ettla. Nevznikl jako poděkování za konec moru, jak bývalo zvykem, ale pro poutníky, kteří tudy putovali na Svatou Horu u Příbrami.",
+    "en": "This Baroque column from 1749 stands in the eastern part of the square. It carries a statue of the Virgin Mary, surrounded by Saints Wenceslas, Vitus, Procopius and Adalbert, with the town's coat of arms on the west side. It was made by Kryštof Knopf to a drawing by Václav Ettl. Unlike most such columns, it was not raised in thanks for the end of a plague but for pilgrims passing through on their way to Svatá Hora near Příbram."
+   },
+   "foto": {
+    "soubor": "mariansky-sloup",
+    "autor": "Stanislav Dusík",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk%2C_Mari%C3%A1nsk%C3%BD_sloup.jpg"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/pamatky-1/",
+    "https://cs.wikipedia.org/wiki/Mariánský_sloup_(Rakovník)"
+   ]
+  },
+  {
+   "id": "kostel-sv-bartolomeje",
+   "oblast": "mesto",
+   "kat": "sakralni",
+   "lat": 50.1037,
+   "lon": 13.7334,
+   "vaha": 3,
+   "zastavka": 8,
+   "nazev": {
+    "cs": "Kostel sv. Bartoloměje",
+    "en": "St Bartholomew's Church"
+   },
+   "text": {
+    "cs": "Gotický kostel uzavírá náměstí od východu. Kostel tu stál už ve 13. století, dnešní pozdně gotická trojlodní stavba z kamene vznikla přestavbou kolem roku 1500. Novogotickou úpravu na konci 19. století vedl Josef Mocker, který dostavoval i svatovítskou katedrálu v Praze. Uvnitř je gotická kazatelna z roku 1504 s baldachýnem podle Mockerova návrhu. Na podestě vstupního schodiště najdete mozaiku pelikána z roku 1895, kterou vyrobila místní šamotka. Do lodi se běžně dá nahlédnout jen přes mříž v předsíni.",
+    "en": "The Gothic church closes the square to the east. A church stood here as early as the 13th century; the present late-Gothic stone church with three aisles is the result of rebuilding around 1500. Its neo-Gothic restoration at the end of the 19th century was led by Josef Mocker, who also worked on completing St Vitus Cathedral in Prague. Inside is a Gothic pulpit from 1504 with a canopy designed by Mocker. On the landing of the entrance steps is a pelican mosaic from 1895, made by the local ceramics factory. Visitors can usually only look into the nave through the grille in the porch."
+   },
+   "foto": {
+    "soubor": "kostel-sv-bartolomeje",
+    "autor": "Vít Švajcr, Dobré světlo.com",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:130927_Rakovnik_0011b.jpg"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/rakovnicka-11/zakosteli/",
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/pamatky-1/"
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/kostel-sv-bartolomeje.mp3",
+     "delka": 39
+    }
+   }
+  },
+  {
+   "id": "zvonice",
+   "oblast": "mesto",
+   "kat": "sakralni",
+   "lat": 50.10398,
+   "lon": 13.73315,
+   "vaha": 2,
+   "zastavka": 3,
+   "nazev": {
+    "cs": "Zvonice u sv. Bartoloměje",
+    "en": "Bell tower"
+   },
+   "text": {
+    "cs": "Zvonice vedle kostela sv. Bartoloměje pochází z roku 1495. Visí v ní velký zvon Bartoloměj, kterému se říká Žebrák. Má průměr 1,60 metru a výšku 1,32 metru. Menší zvon Václav, zvaný Mlynář, má v průměru 1,37 metru. Kostel, zvonice a Pražská brána stojí těsně u sebe a tvoří památkový celek zvaný Zákostelí.",
+    "en": "The bell tower beside St Bartholomew's Church dates from 1495. It holds the great bell Bartholomew, nicknamed the Beggar, 1.60 metres across and 1.32 metres high. The smaller bell, Wenceslas, known as the Miller, is 1.37 metres across. The church, the bell tower and the Prague Gate stand close together and form the historic ensemble called Zákostelí, which means behind the church."
+   },
+   "foto": {
+    "soubor": "zvonice",
+    "autor": "ŠJů",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk%2C_Velk%C3%A1_zvonice%2C_od_%C5%BDi%C5%BEkova_n%C3%A1m%C4%9Bst%C3%AD.jpg"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/pamatky-1/",
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/rakovnicka-11/zakosteli/"
+   ]
+  },
+  {
+   "id": "pieta",
+   "oblast": "mesto",
+   "kat": "sakralni",
+   "lat": 50.10361,
+   "lon": 13.73301,
+   "vaha": 2,
+   "zastavka": 4,
+   "nazev": {
+    "cs": "Pieta z rakovnické mozaiky",
+    "en": "Pietà mosaic"
+   },
+   "text": {
+    "cs": "Na jižní vnější stěně kostela sv. Bartoloměje, mezi opěrnými pilíři směrem do parku, je obraz Piety: Panna Marie drží v náručí mrtvého Krista. Obraz z roku 1934 je z řezané mozaiky. Techniku vymyslel v roce 1904 ředitel rakovnické šamotky Emil Sommerschuh a zdokonalil ji malíř Jano Köhler. Köhler Pietu původně navrhl pro třinácté zastavení křížové cesty na Svatém Hostýně. Šamotka dodávala keramiku i do interiérů pražského Obecního domu a hotelu Imperial.",
+    "en": "On the south outer wall of St Bartholomew's Church, between the buttresses facing the park, is a Pietà: the Virgin Mary holding the dead Christ. The 1934 picture is made of cut mosaic, a technique invented in 1904 by Emil Sommerschuh, director of the Rakovník ceramics factory, and perfected by the painter Jano Köhler. Köhler originally designed the Pietà for the thirteenth Station of the Cross at the pilgrimage site of Svatý Hostýn. The same factory supplied ceramics for the interiors of the Municipal House and the Hotel Imperial in Prague."
+   },
+   "foto": {
+    "soubor": "pieta",
+    "autor": "ŠJů",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk%2C_kostel_svat%C3%A9ho_Bartolom%C4%9Bje%2C_obraz_na_ji%C5%BEn%C3%AD_st%C4%9Bn%C4%9B.jpg"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/rakovnicka-11/pieta/"
+   ]
+  },
+  {
+   "id": "prazska-brana",
+   "oblast": "mesto",
+   "kat": "pamatky",
+   "lat": 50.10364,
+   "lon": 13.73438,
+   "vaha": 3,
+   "zastavka": 5,
+   "nazev": {
+    "cs": "Pražská brána",
+    "en": "Prague Gate"
+   },
+   "text": {
+    "cs": "Pražskou branou v letech 1516 až 1517 začala stavba kamenných hradeb. Brána je k hlavní římse vysoká 12,3 metru a zdi má silné až 1,6 metru. Z původních čtyř městských bran zůstala jen ona a Vysoká brána, Svatojilská a Lubenská zanikly. Uvnitř je expozice o Sboru rakovnických ostrostřelců s replikou střelnice, kde si můžete zastřílet na terč. Platí sem vstupenka do Muzea T. G. M.",
+    "en": "Building the Prague Gate in 1516 and 1517 was the first step towards the town's stone walls. The gate is 12.3 metres high to the main cornice, with walls up to 1.6 metres thick. Of Rakovník's four original gates, only this one and the High Gate survive; the St Giles and Lubná gates are gone. Inside is an exhibition about the Rakovník Marksmen's Corps with a replica shooting range where you can try your aim. The T. G. M. Museum ticket is valid here."
+   },
+   "foto": {
+    "soubor": "prazska-brana",
+    "autor": "Stanislav Dusík",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk_-_Pra%C5%BEsk%C3%A1_br%C3%A1na.jpg"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/pamatky-1/",
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/rakovnicka-11/muzeum/",
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/rakovnicka-11/vysoka-brana/"
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/prazska-brana.mp3",
+     "delka": 32
+    }
+   }
+  },
+  {
+   "id": "muzeum-tgm",
+   "oblast": "mesto",
+   "kat": "muzea",
+   "lat": 50.10348,
+   "lon": 13.734,
+   "vaha": 3,
+   "zastavka": 8,
+   "nazev": {
+    "cs": "Muzeum T. G. M.",
+    "en": "T. G. M. Museum"
+   },
+   "text": {
+    "cs": "Muzeum sídlí v barokním paláci, který si v roce 1781 postavili cisterciáci z Plas jako zastávku na cestách do Prahy. Po zrušení kláštera v roce 1785 tu byla textilní dílna, pošta, první tiskárna ve městě a později činžovní dům. Muzeem je od 30. let 20. století. Jméno nese po prezidentu Masarykovi, expozice se ale věnují dějinám Rakovnicka a keramice značky RAKO. Bitvu u Rakovníka z roku 1620 přibližuje multimediální projekce s prostorovým modelem. Na nádvoří je lapidárium se znakem města z roku 1525 a cechovními deskami z Vysoké brány.",
+    "en": "The museum occupies a Baroque palace built in 1781 by the Cistercians of Plasy as a stopover on their journeys to Prague. After the monastery was dissolved in 1785, the building housed a textile workshop, a post office, the town's first printing works and later flats. It has been a museum since the 1930s. It is named after President Masaryk, but the exhibitions cover the history of the Rakovník region and RAKO ceramics. A multimedia show with a three-dimensional model brings the Battle of Rakovník of 1620 to life. The courtyard holds a collection of stonework, including the town's coat of arms from 1525 and guild plaques from the High Gate."
+   },
+   "foto": {
+    "soubor": "muzeum-tgm",
+    "autor": "ŠJů",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk%2C_muzeum_TGM%2C_od_vstupn%C3%AD_br%C3%A1ny.jpg"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/rakovnicka-11/muzeum/",
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/pamatky-1/"
+   ]
+  },
+  {
+   "id": "gymnazium",
+   "oblast": "mesto",
+   "kat": "pamatky",
+   "lat": 50.10435,
+   "lon": 13.73321,
+   "vaha": 1,
+   "zastavka": 3,
+   "nazev": {
+    "cs": "Gymnázium Zikmunda Wintra",
+    "en": "Zikmund Winter Grammar School"
+   },
+   "text": {
+    "cs": "Rakovnická reálka byla první reálnou školou v Čechách, otevřela se v roce 1833. Peníze na ni dal pražský arcibiskup Leopold Chlumčanský na radu Matyáše Kaliny z Jäthensteinu. Do roku 1866 se tu učilo německy. Gymnáziem je škola od roku 1936 a o rok později dostala jméno po historikovi a spisovateli Zikmundu Wintrovi, který tu v letech 1874 až 1884 učil. Studovali tu například malíř Václav Rabas, pěvec Karel Burian nebo generál Antonín Hasal.",
+    "en": "Opened in 1833, the Rakovník Realschule was the first school of its kind in Bohemia. It was funded by the Archbishop of Prague, Leopold Chlumčanský, on the advice of Matyáš Kalina of Jäthenstein. Lessons were taught in German until 1866. The school became a grammar school in 1936, and a year later it was named after the historian and writer Zikmund Winter, who taught here from 1874 to 1884. Former pupils include the painter Václav Rabas, the singer Karel Burian and General Antonín Hasal."
+   },
+   "foto": {
+    "soubor": "gymnazium",
+    "autor": "ŠJů",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk%2C_Gymn%C3%A1zium_Zikmunda_Wintra.jpg"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/rakovnicka-11/gymnazium/"
+   ]
+  },
+  {
+   "id": "lechnyrovna",
+   "oblast": "mesto",
+   "kat": "muzea",
+   "lat": 50.10455,
+   "lon": 13.73411,
+   "vaha": 2,
+   "zastavka": 5,
+   "nazev": {
+    "cs": "Roubenka Lechnýřovna",
+    "en": "Lechnýřovna log house"
+   },
+   "text": {
+    "cs": "V uličce V Hradbách stojí poslední roubený dům v centru Rakovníka. Vznikl před rokem 1800. Přední část je roubená a omítnutá hlínou, takzvaně v kožichu, zadní polovina je kamenná. Po opravě v letech 2011 a 2012 v něm městská knihovna otevřela expozici loutek a výstavu o pověstech Rakovnicka. Roubenka je také pobočkou informačního centra. Hned vedle stojí Mayerova vila z roku 1869, kde vyrůstal spisovatel Jaroslav Maria.",
+    "en": "In the lane V Hradbách stands the last log house in central Rakovník. It was built before 1800. The front part is a timber structure covered in clay plaster, while the back half is stone. After restoration in 2011 and 2012, the town library opened a puppet exhibition and a display of local legends here. The house is also a branch of the information centre. Next door is the Mayer villa of 1869, the childhood home of the writer Jaroslav Maria."
+   },
+   "foto": {
+    "soubor": "lechnyrovna",
+    "autor": "Sovicka169",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk%2C_V_Hradb%C3%A1ch_185.jpg"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/roubenka-lechnyrovna/",
+    "https://cs.wikipedia.org/wiki/Lechnýřovna"
+   ]
+  },
+  {
+   "id": "vysoka-brana",
+   "oblast": "mesto",
+   "kat": "pamatky",
+   "lat": 50.10587,
+   "lon": 13.73188,
+   "vaha": 3,
+   "zastavka": 8,
+   "nazev": {
+    "cs": "Vysoká brána",
+    "en": "High Gate"
+   },
+   "text": {
+    "cs": "Vysoká brána měří 46 metrů a vznikla v letech 1518 až 1524, hned po Pražské bráně. Výšku potřebovala kvůli hřbetu Bendovky severně od města: stráž z otevřeného ochozu ve 31 metrech viděla až za něj. Zdi jsou silné 2,35 metru a předbraní má cimbuří. Brána sloužila i jako vězení. V letní sezoně je z ní vyhlídková věž s expozicí gotických deskových obrazů a fotografií starého Rakovníka.",
+    "en": "The High Gate is 46 metres tall and was built in 1518 to 1524, right after the Prague Gate. It needed the height because of the Bendovka ridge north of the town: from the open gallery 31 metres up, the watch could see beyond it. The walls are 2.35 metres thick and the barbican has battlements. The gate also served as a prison. In the summer season it is a lookout tower with an exhibition of Gothic panel paintings and old photographs of Rakovník."
+   },
+   "foto": {
+    "soubor": "vysoka-brana",
+    "autor": "Milan Zahn",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Vysok%C3%A1_br%C3%A1na_01.JPG"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/rakovnicka-11/vysoka-brana/",
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/pamatky-1/",
+    "https://cs.wikipedia.org/wiki/Vysoká_brána"
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/vysoka-brana.mp3",
+     "delka": 32
+    }
+   }
+  },
+  {
+   "id": "dum-u-samsona",
+   "oblast": "mesto",
+   "kat": "pamatky",
+   "lat": 50.10596,
+   "lon": 13.73038,
+   "vaha": 2,
+   "zastavka": 4,
+   "nazev": {
+    "cs": "Dům U Samsona",
+    "en": "Samson House"
+   },
+   "text": {
+    "cs": "Dům U Samsona je nejlépe zachovaný renesanční dům ve městě. Fasádu zdobí sgrafita, mezi nimi výjevy ze života biblického Samsona. Dům patřil rodině Samsonů, ze které vzešli rakovničtí primátoři. Stojí v bývalé židovské čtvrti kolem ulic Vysoká, V Brance, Grillova a U Hluboké studny. Dnes v něm sídlí Galerie Samson Cafeé.",
+    "en": "Samson House is the best-preserved Renaissance house in town. Its front is decorated with sgraffito, including scenes from the life of the biblical Samson. The house belonged to the Samson family, which gave the town several mayors. It stands in the former Jewish quarter, around Vysoká, V Brance, Grillova and U Hluboké studny streets. Today it houses the Galerie Samson Cafeé."
+   },
+   "foto": {
+    "soubor": "dum-u-samsona",
+    "autor": "Leny Šmídová",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Galerie_Samson-Cafe%C3%A9%2C_sgrafita.jpg"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/pamatky-1/",
+    "https://cs.wikipedia.org/wiki/Samsonův_dům"
+   ]
+  },
+  {
+   "id": "rabasova-galerie",
+   "oblast": "mesto",
+   "kat": "muzea",
+   "lat": 50.1061,
+   "lon": 13.73,
+   "vaha": 3,
+   "zastavka": 6,
+   "nazev": {
+    "cs": "Rabasova galerie a synagoga",
+    "en": "Rabas Gallery and synagogue"
+   },
+   "text": {
+    "cs": "Synagoga ve Vysoké ulici pochází z roku 1763. Zachovala se v ní modlitebna se štukovou výzdobou a po opravě v letech 1992 až 1994 je z ní koncertní Heroldova síň, pojmenovaná po violistovi Jiřím Heroldovi. V sousední bývalé židovské škole je Rabasova galerie s obrazy Václava Rabase, malíře krajiny kolem rodných Krušovic. Visí tu třeba Vzpomínka na maminku z roku 1914 nebo Krušovická kopanina. Rabas byl v roce 1945 jmenován národním umělcem.",
+    "en": "The synagogue in Vysoká Street dates from 1763. Its prayer hall with stucco decoration has survived, and since restoration in 1992 to 1994 it has been the Herold Hall, a concert venue named after the violist Jiří Herold. The former Jewish school next door holds the Rabas Gallery, devoted to Václav Rabas, who painted the countryside around his native Krušovice. Works on show include Memory of My Mother from 1914 and The Krušovice Hillside. Rabas was named National Artist in 1945."
+   },
+   "foto": {
+    "soubor": "rabasova-galerie",
+    "autor": "Kenyh Cevarom",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovnik_synagoga_galerie_4175.JPG"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/rakovnicka-11/rabasova-galerie/",
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/pamatky-1/"
+   ]
+  },
+  {
+   "id": "zidovsky-hrbitov",
+   "oblast": "mesto",
+   "kat": "sakralni",
+   "lat": 50.0993,
+   "lon": 13.7438,
+   "vaha": 2,
+   "zastavka": 8,
+   "nazev": {
+    "cs": "Židovský hřbitov",
+    "en": "Jewish cemetery"
+   },
+   "text": {
+    "cs": "Židovský hřbitov leží v prudké stráni na východním okraji města, v ulici Františka Diepolta. Založili ho v roce 1635. Většina náhrobků s hebrejskými nápisy je barokních a klasicistních a zachoval se i klasicistní domek hrobníka. Pohřbívalo se tu do 20. let 20. století. Hřbitov bývá zamčený, vstup je možný po domluvě se správcem.",
+    "en": "The Jewish cemetery lies on a steep slope on the eastern edge of town, in František Diepolt Street. It was founded in 1635. Most of the gravestones with Hebrew inscriptions are Baroque or Neoclassical, and the Neoclassical gravedigger's house has survived too. Burials took place here until the 1920s. The cemetery is usually locked; visits can be arranged with the caretaker."
+   },
+   "foto": {
+    "soubor": "zidovsky-hrbitov",
+    "autor": "Czeva",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:%C5%BDH_Rakovn%C3%ADk_06.jpg"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/pamatky-1/",
+    "https://cs.wikipedia.org/wiki/Židovský_hřbitov_v_Rakovníku"
+   ]
+  },
+  {
+   "id": "sokolovna",
+   "oblast": "mesto",
+   "kat": "pamatky",
+   "lat": 50.10213,
+   "lon": 13.73308,
+   "vaha": 2,
+   "zastavka": 3,
+   "nazev": {
+    "cs": "Sokolovna",
+    "en": "Sokol hall"
+   },
+   "text": {
+    "cs": "Sokolovnu navrhl architekt Otakar Novotný. Otevřela se 13. června 1914, dva týdny před sarajevským atentátem. Kvůli neomítaným bílým cihlám se jí říká Bílý dům. Vedle cvičení se tu pořádaly i koncerty: v roce 1914 tu zpíval tenorista Karel Burian, v roce 1924 americký pěvec Roland Hayes. V roce 1926 tu město slavnostně přivítalo prezidenta Masaryka. Od roku 2017 je sokolovna národní kulturní památkou. Interiér není veřejnosti přístupný.",
+    "en": "The Sokol gymnasium was designed by the architect Otakar Novotný and opened on 13 June 1914, two weeks before the Sarajevo assassination. Its bare white brick earned it the nickname the White House. Besides gymnastics it hosted concerts: the tenor Karel Burian sang here in 1914 and the American singer Roland Hayes in 1924. In 1926 the town gave President Masaryk a festive welcome here. It has been a national cultural monument since 2017. The interior is not open to the public."
+   },
+   "foto": {
+    "soubor": "sokolovna",
+    "autor": "ŠJů",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk%2C_sokolovna%2C_p%C5%99es_potok.jpg"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/rakovnicka-11/sokolovna/",
+    "https://cs.wikipedia.org/wiki/Sokolovna_v_Rakovníku"
+   ]
+  },
+  {
+   "id": "tylovo-divadlo",
+   "oblast": "mesto",
+   "kat": "pamatky",
+   "lat": 50.10278,
+   "lon": 13.7314,
+   "vaha": 1,
+   "zastavka": 3,
+   "nazev": {
+    "cs": "Tylovo divadlo",
+    "en": "Tyl Theatre"
+   },
+   "text": {
+    "cs": "Na místě divadla stála původně Wagnerova chalupa, ze které se stal hostinec U Zlaté štiky. V jeho sále se pak pořádaly koncerty a plesy. Později tu byl hotel, Lidový dům sociálních demokratů s krátce fungujícím kinem a dělnická tělocvičná jednota. Po druhé světové válce budovu užíval divadelní spolek Tyl. Dnešní podobu má od přestavby v roce 1998 a sídlí tu kulturní centrum.",
+    "en": "The site first held Wagner's cottage, which became the Golden Pike inn. Its hall later hosted concerts and balls. Over the years the building was a hotel, the Social Democrats' People's House with a short-lived cinema, and a workers' gymnastics club. After the Second World War it was used by the Tyl theatre society. It got its present form in a 1998 rebuilding and is now home to the town's cultural centre."
+   },
+   "foto": {
+    "soubor": "tylovo-divadlo",
+    "autor": "ŠJů",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk%2C_Tylovo_divadlo.jpg"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/pamatky-1/"
+   ]
+  },
+  {
+   "id": "cermakovy-sady",
+   "oblast": "mesto",
+   "kat": "priroda",
+   "lat": 50.1024,
+   "lon": 13.7346,
+   "vaha": 2,
+   "zastavka": 8,
+   "nazev": {
+    "cs": "Čermákovy sady",
+    "en": "Čermák Gardens"
+   },
+   "text": {
+    "cs": "Park jižně od kostela sv. Bartoloměje nese jméno starosty Josefa Čermáka, který rakovnické sady založil. Stojí tu socha T. G. Masaryka, pomníky Bedřicha Smetany, mistra Jana Husa a Františka Palackého a busta Antonína Dvořáka. Hudební altán navrhl architekt Jan Rössler, otevřel se 19. srpna 1928 a je volně přístupný. Nedaleko je funkcionalistická budova Masarykovy obchodní akademie z roku 1927 od F. A. Libry.",
+    "en": "The park south of St Bartholomew's Church is named after Mayor Josef Čermák, who founded the town's parks. It holds a statue of T. G. Masaryk, memorials to Bedřich Smetana, Jan Hus and František Palacký, and a bust of Antonín Dvořák. The music pavilion was designed by the architect Jan Rössler, opened on 19 August 1928 and is open to all. Nearby stands the functionalist Masaryk Business Academy, designed by F. A. Libra in 1927."
+   },
+   "foto": {
+    "soubor": "cermakovy-sady",
+    "autor": "Zdenek952",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk_%C4%8Cerm%C3%A1kovy_sady_alt%C3%A1n.jpg"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/pamatky-1/",
+    "https://www.infocentrum-rakovnik.cz/rok-zikmunda-wintra/vylety-vychazky/"
+   ]
+  },
+  {
+   "id": "hrbitov-trojice",
+   "oblast": "mesto",
+   "kat": "sakralni",
+   "lat": 50.10704,
+   "lon": 13.72462,
+   "vaha": 2,
+   "zastavka": 8,
+   "nazev": {
+    "cs": "Hřbitov s kostelem Nejsvětější Trojice",
+    "en": "Holy Trinity cemetery"
+   },
+   "text": {
+    "cs": "Na hřbitově západně od centra stojí renesanční kostel Nejsvětější Trojice, který v letech 1585 až 1588 postavili italští stavitelé. Dřevěná zvonice vedle něj pochází z druhé poloviny 16. století a má šestibokou podezdívku. Platí za nejcennější dřevěnou zvonici v Česku. Kaple sv. Rocha z roku 1726 má trojúhelníkový půdorys a připomíná morovou epidemii, uvnitř je socha světce v životní velikosti. Najdete tu i hrobku rodiny mydláře Františka Otty. Z jeho firmy později vznikla Rakona.",
+    "en": "The cemetery west of the centre holds the Renaissance Church of the Holy Trinity, built by Italian builders in 1585 to 1588. The wooden bell tower beside it, on a hexagonal stone base, dates from the second half of the 16th century and is considered the most valuable wooden bell tower in the country. The Chapel of St Roch from 1726 has a triangular plan, recalls a plague epidemic and holds a life-size statue of the saint. The cemetery is also home to the family tomb of the soap maker František Otta, whose firm later became the Rakona factory."
+   },
+   "foto": {
+    "soubor": "hrbitov-trojice",
+    "autor": "Barocco",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:D%C5%99ev%C4%9Bn%C3%A1_zvonice_na_h%C5%99bitov%C4%9B_v_Rakovn%C3%ADku_%28Q104981807%29_01.jpg"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/pamatky-1/",
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/rakovnicka-11/stopy-frantiska-otty/"
+   ]
+  },
+  {
+   "id": "kostel-sv-jilji",
+   "oblast": "mesto",
+   "kat": "sakralni",
+   "lat": 50.10888,
+   "lon": 13.70981,
+   "vaha": 2,
+   "zastavka": 5,
+   "nazev": {
+    "cs": "Kostel sv. Jiljí",
+    "en": "St Giles' Church"
+   },
+   "text": {
+    "cs": "Malý pozdně gotický kostel stojí na západním okraji města. Podle pověsti tu stálo první osídlení, ze kterého vyrostl Rakovník. Presbytář má žebrovou klenbu. Kostel dnes užívá pravoslavná církev. Nedaleko je křížová cesta a poustevna.",
+    "en": "This small late-Gothic church stands on the western edge of town. According to legend, the first settlement that grew into Rakovník stood here. The chancel has a ribbed vault. The church is now used by the Orthodox Church. Stations of the Cross and a hermitage are close by."
+   },
+   "foto": {
+    "soubor": "kostel-sv-jilji",
+    "autor": "Kopecká Michaela",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Kostel_sv._Jilj%C3%AD_%28Rakovn%C3%ADk%29_pohled_jihov%C3%BDchodn%C3%AD.jpg"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/pamatky-1/",
+    "https://cs.wikipedia.org/wiki/Kostel_svatého_Jiljí_(Rakovník)"
+   ]
+  },
+  {
+   "id": "pivovar-rakovnik",
+   "oblast": "mesto",
+   "kat": "pivo-vlaky",
+   "lat": 50.1058,
+   "lon": 13.726,
+   "vaha": 2,
+   "zastavka": 4,
+   "nazev": {
+    "cs": "Pivovar Rakovník",
+    "en": "Rakovník brewery"
+   },
+   "text": {
+    "cs": "Pivo se v Rakovníku vaří od 15. století. Dnešní pivovar vyrábí piva značek Bakalář, Černovar a Pražačka. Rakovnické pivo opěvuje staré latinské rčení: Unus papa Romae, unus portus Anconae, una turris Cremonae, una ceres Raconae. Tedy jeden papež v Římě, jeden přístav v Anconě, jedna věž v Cremoně a jedno pivo v Rakovníku.",
+    "en": "Beer has been brewed in Rakovník since the 15th century. Today's brewery makes the Bakalář, Černovar and Pražačka brands. An old Latin saying praises the local beer: Unus papa Romae, unus portus Anconae, una turris Cremonae, una ceres Raconae. One pope in Rome, one port in Ancona, one tower in Cremona and one beer in Rakovník."
+   },
+   "foto": {
+    "soubor": "pivovar-rakovnik",
+    "autor": "ŠJů",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk%2C_pivovar%2C_z_ul._Dukel._hrdin%C5%AF_%2801%29.jpg"
+   },
+   "zdroje": [
+    "https://cs.wikipedia.org/wiki/Pivovar_Rakovník",
+    "https://www.infocentrum-rakovnik.cz/volny-cas/tipy-na-vylety/"
+   ]
+  },
+  {
+   "id": "lexova-vila",
+   "oblast": "mesto",
+   "kat": "pamatky",
+   "lat": 50.10086,
+   "lon": 13.73862,
+   "vaha": 1,
+   "zastavka": 3,
+   "nazev": {
+    "cs": "Lexova vila",
+    "en": "Lexa villa"
+   },
+   "text": {
+    "cs": "Vilu s ateliérem si nechal postavit malíř František Lexa, profesor rakovnické reálky. Navrhl ji architekt Otakar Novotný, který později v Rakovníku navrhl i sokolovnu. Dům dokončený v roce 1910 ukazuje vliv tehdejší holandské a německé architektury. Vila se zahradou stojí ve Štemberově ulici čp. 581. Říká se jí také Na Losích.",
+    "en": "The painter František Lexa, a teacher at the Rakovník Realschule, had this villa with a studio built for himself. It was designed by the architect Otakar Novotný, who later designed Rakovník's Sokol hall as well. Completed in 1910, the house shows the influence of Dutch and German architecture of the time. The villa and its garden are in Štemberova Street, No. 581. It is also known as Na Losích."
+   },
+   "foto": {
+    "soubor": "lexova-vila",
+    "autor": "Tomáš Novotný",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Villa_Lexa_165.jpg"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/rakovnicka-11/sokolovna/",
+    "https://cs.wikipedia.org/wiki/Lexova_vila"
+   ]
+  },
+  {
+   "id": "krivoklat",
+   "oblast": "okoli",
+   "kat": "hrady",
+   "lat": 50.03778,
+   "lon": 13.8725,
+   "vaha": 3,
+   "zastavka": 60,
+   "nazev": {
+    "cs": "Hrad Křivoklát",
+    "en": "Křivoklát Castle"
+   },
+   "text": {
+    "cs": "Křivoklát patří k nejstarším a nejvýznamnějším hradům českých knížat a králů. Stojí na skalním ostrohu nad Rakovnickým potokem a podobu mu dali Přemyslovci, Lucemburkové i Jagellonci. Z královského sídla se později stalo vězení, kde byl zavřený i anglický alchymista Edward Kelley. Královský sál je druhým největším gotickým sálem v Čechách. Hrad je od roku 1989 národní kulturní památkou. Natáčely se tu pohádky Jak se budí princezny a Anděl Páně i zahraniční filmy Bratři Grimmové a Wanted.",
+    "en": "Křivoklát is one of the oldest and most important castles of the Bohemian dukes and kings. It stands on a rocky spur above the Rakovník Brook and was shaped by the Přemyslid, Luxembourg and Jagiellonian dynasties. The royal residence later became a prison, where the English alchemist Edward Kelley was held. Its Royal Hall is the second-largest Gothic hall in Bohemia. The castle has been a national cultural monument since 1989. Films shot here include the Czech fairy tales Jak se budí princezny and Anděl Páně, as well as The Brothers Grimm and Wanted."
+   },
+   "foto": {
+    "soubor": "krivoklat",
+    "autor": "Petr1888",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Hrad_K%C5%99ivokl%C3%A1t_-_05.jpg"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/okoli-mesta/hrady-a-zamky/",
+    "https://cs.wikipedia.org/wiki/Křivoklát_(hrad)"
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/krivoklat.mp3",
+     "delka": 36
+    }
+   }
+  },
+  {
+   "id": "hamousuv-statek",
+   "oblast": "okoli",
+   "kat": "muzea",
+   "lat": 50.04153,
+   "lon": 13.92069,
+   "vaha": 2,
+   "zastavka": 40,
+   "nazev": {
+    "cs": "Hamousův statek ve Zbečně",
+    "en": "Hamous Farm, Zbečno"
+   },
+   "text": {
+    "cs": "Hamousův statek ve Zbečně (čp. 22) je výjimečně dobře zachovaná roubená usedlost. Patří státu, spravuje ho Národní památkový ústav a můžete si ho prohlédnout. Ze Zbečna vede údolím ke Klíčavské přehradě výlet dlouhý 10 až 13 kilometrů. Po naučné stezce Brdatka se dá podél Berounky dojít na Křivoklát.",
+    "en": "Hamous Farm in Zbečno (No. 22) is an exceptionally well-preserved timber farmstead. It belongs to the state, is managed by the National Heritage Institute and is open to visitors. From Zbečno, a walk of 10 to 13 kilometres leads up the valley to the Klíčava dam, and the Brdatka nature trail follows the Berounka to Křivoklát."
+   },
+   "foto": {
+    "soubor": "hamousuv-statek",
+    "autor": "ŠJů",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Hamous%C5%AFv_statek.jpg"
+   },
+   "zdroje": [
+    "https://cs.wikipedia.org/wiki/Hamousův_statek",
+    "https://www.infocentrum-rakovnik.cz/volny-cas/tipy-na-vylety/"
+   ]
+  },
+  {
+   "id": "brdatka",
+   "oblast": "okoli",
+   "kat": "priroda",
+   "lat": 50.0493,
+   "lon": 13.8919,
+   "vaha": 2,
+   "zastavka": 20,
+   "nazev": {
+    "cs": "Přírodní rezervace Brdatka",
+    "en": "Brdatka nature reserve"
+   },
+   "text": {
+    "cs": "Přírodní rezervace Brdatka chrání od roku 1984 suťové svahy na levém břehu Berounky mezi Křivoklátem a Zbečnem. Prochází jí naučná stezka dlouhá 3,3 kilometru se 16 zastávkami. Na celé trase nastoupáte 186 metrů.",
+    "en": "Since 1984 the Brdatka nature reserve has protected scree slopes on the left bank of the Berounka between Křivoklát and Zbečno. A 3.3-kilometre nature trail with 16 stops runs through it, climbing 186 metres in total."
+   },
+   "foto": {
+    "soubor": "brdatka",
+    "autor": "Petr1888",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:PR_Brdatka_24.jpg"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/okoli-mesta/naucne-stezky/",
+    "https://cs.wikipedia.org/wiki/Brdatka"
+   ]
+  },
+  {
+   "id": "klicava",
+   "oblast": "okoli",
+   "kat": "priroda",
+   "lat": 50.06475,
+   "lon": 13.93483,
+   "vaha": 2,
+   "zastavka": 15,
+   "nazev": {
+    "cs": "Přehrada Klíčava",
+    "en": "Klíčava dam"
+   },
+   "text": {
+    "cs": "Přehrada Klíčava leží v křivoklátských lesích nad Zbečnem. Nádrž je v uzavřené Lánské oboře, a tak je pro veřejnost přístupná jen koruna hráze. Výlet sem se dá spojit s Hamousovým statkem, trasa ze Zbečna měří 10 až 13 kilometrů.",
+    "en": "The Klíčava reservoir lies in the Křivoklát forests above Zbečno. The water itself is inside the closed Lány game park, so only the crest of the dam is open to the public. A visit combines well with Hamous Farm: the walk from Zbečno is 10 to 13 kilometres."
+   },
+   "foto": {
+    "soubor": "klicava",
+    "autor": "ŠJů",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Kl%C3%AD%C4%8Davsk%C3%A1_p%C5%99ehrada-n%C3%A1vodn%C3%AD_strana.jpg"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/volny-cas/tipy-na-vylety/"
+   ]
+  },
+  {
+   "id": "tyrov",
+   "oblast": "okoli",
+   "kat": "hrady",
+   "lat": 49.97333,
+   "lon": 13.78972,
+   "vaha": 3,
+   "zastavka": 30,
+   "nazev": {
+    "cs": "Zřícenina hradu Týřov",
+    "en": "Týřov Castle ruins"
+   },
+   "text": {
+    "cs": "Zřícenina hradu Týřov stojí na ostrožně nad Úpořským potokem a Berounkou. Hrad vznikl ve 13. století podle francouzského vzoru jako kastel s pravidelným půdorysem, což bylo tehdy ve střední Evropě vzácné. Váže se k němu pověst o dvanácti zakletých dívkách, které hlídají poklad. Okolí chrání národní přírodní rezervace Týřov. Ke zřícenině vede cesta od Skryjského mostu, vstup je volný.",
+    "en": "The ruins of Týřov Castle stand on a spur above the Úpoř brook and the Berounka. The castle was built in the 13th century on a French model, as a castellum with a regular plan, which was rare in Central Europe at the time. Legend tells of twelve enchanted maidens guarding a treasure here. The surroundings are protected as the Týřov National Nature Reserve. A path from the Skryje bridge leads to the ruins, and entry is free."
+   },
+   "foto": {
+    "soubor": "tyrov",
+    "autor": "JAn Dudík",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:T%C3%BD%C5%99ov_.JPG"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/okoli-mesta/hrady-a-zamky/",
+    "https://cs.wikipedia.org/wiki/Týřov"
+   ]
+  },
+  {
+   "id": "skryje",
+   "oblast": "okoli",
+   "kat": "muzea",
+   "lat": 49.96451,
+   "lon": 13.76582,
+   "vaha": 2,
+   "zastavka": 30,
+   "nazev": {
+    "cs": "Památník Joachima Barranda, Skryje",
+    "en": "Joachim Barrande Memorial, Skryje"
+   },
+   "text": {
+    "cs": "Skryje jsou obec nad Berounkou, asi 16 kilometrů jižně od Rakovníka. Stojí tu památník francouzského inženýra a paleontologa Joachima Barranda, který v okolí objevil a popsal řadu druhů prvohorních živočichů, hlavně trilobitů. Památník spravuje Muzeum T. G. M. Rakovník a otevřený je v sezoně. Ze Skryjí se dá dojít ke zřícenině hradu Týřov.",
+    "en": "Skryje is a village above the Berounka, about 16 kilometres south of Rakovník. It has a memorial to the French engineer and palaeontologist Joachim Barrande, who discovered and described many species of Palaeozoic animals in the area, trilobites above all. The memorial is run by the T. G. M. Museum in Rakovník and is open in season. From Skryje you can walk to the ruins of Týřov Castle."
+   },
+   "foto": {
+    "soubor": "skryje",
+    "autor": "ŠJů",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Skryje_%28RA%29%2C_po%C5%A1ta_a_muzeum.jpg"
+   },
+   "zdroje": [
+    "https://cs.wikipedia.org/wiki/Památník_Joachima_Barranda",
+    "https://www.infocentrum-rakovnik.cz/volny-cas/tipy-na-vylety/"
+   ]
+  },
+  {
+   "id": "krakovec",
+   "oblast": "okoli",
+   "kat": "hrady",
+   "lat": 50.01717,
+   "lon": 13.63936,
+   "vaha": 3,
+   "zastavka": 40,
+   "nazev": {
+    "cs": "Hrad Krakovec",
+    "en": "Krakovec Castle"
+   },
+   "text": {
+    "cs": "Hrad Krakovec založil na začátku 80. let 14. století Jíra z Roztok. Stavba spojuje pevnost s pohodlným panským sídlem. Od roku 1443 hrad patřil Kolovratům a od roku 1548 Lobkovicům, kteří ho renesančně upravili. Krakovec byl posledním místem, kde pobýval mistr Jan Hus před cestou do Kostnice. Přístupový most je postavený bez jediného hřebíku. Natáčel se tu film Ať žijí duchové! Hrad spravuje Národní památkový ústav a je otevřený návštěvníkům.",
+    "en": "Krakovec Castle was founded in the early 1380s by Jíra of Roztoky. It combines a fortress with a comfortable residence. From 1443 it belonged to the Kolovrat family and from 1548 to the Lobkowiczes, who rebuilt it in Renaissance style. Krakovec was the last place Jan Hus stayed before he set off for Constance. The access bridge was built without a single nail. The Czech family film Ať žijí duchové! was shot here. The castle is managed by the National Heritage Institute and open to visitors."
+   },
+   "foto": {
+    "soubor": "krakovec",
+    "autor": "Huhulenik",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Krakovec_Castle_1.jpg"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/okoli-mesta/hrady-a-zamky/",
+    "https://cs.wikipedia.org/wiki/Krakovec_(hrad)"
+   ]
+  },
+  {
+   "id": "velka-bukova",
+   "oblast": "okoli",
+   "kat": "priroda",
+   "lat": 50.03263,
+   "lon": 13.83716,
+   "vaha": 2,
+   "zastavka": 15,
+   "nazev": {
+    "cs": "Rozhledna Velká Buková",
+    "en": "Velká Buková lookout tower"
+   },
+   "text": {
+    "cs": "Dřevěnou rozhlednu s trojúhelníkovým půdorysem navrhl architekt Karel Zuska a otevřela se 28. září 2009. Postavili ji z 85 kubických metrů modřínu z místních lesů. Měří 14,2 metru a na vyhlídku vede 72 schodů. Výhled sahá na Týřov, Velkou Pleš a údolí Berounky, za dobrého počasí až na Krušné hory s Klínovcem.",
+    "en": "This wooden lookout tower on a triangular plan was designed by the architect Karel Zuska and opened on 28 September 2009. It was built from 85 cubic metres of larch from local forests. The tower is 14.2 metres tall, with 72 steps to the top. The view takes in Týřov, Velká Pleš and the Berounka valley, and in good weather reaches the Ore Mountains with Klínovec."
+   },
+   "foto": {
+    "soubor": "velka-bukova",
+    "autor": "Aktron",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Velk%C3%A1_Bukov%C3%A1%2C_rozhledna.jpg"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/okoli-mesta/rozhledny/"
+   ]
+  },
+  {
+   "id": "senecka-hora",
+   "oblast": "okoli",
+   "kat": "priroda",
+   "lat": 50.05942,
+   "lon": 13.72547,
+   "vaha": 2,
+   "zastavka": 15,
+   "nazev": {
+    "cs": "Rozhledna Senecká hora",
+    "en": "Senecká hora lookout tower"
+   },
+   "text": {
+    "cs": "Rozhledna na Senecké hoře u Pavlíkova stojí 506 metrů nad mořem. Navrhl ji Eugen Točík a otevřela se 2. května 2015. Měří 21,55 metru a má dvě vyhlídkové plošiny, ve výšce 7,9 a 18,4 metru. Z horní uvidíte Rakovnickou kotlinu, Doupovské a Krušné hory i Brdy. K rozhledně vede naučná stezka dlouhá 4,5 kilometru.",
+    "en": "The lookout tower on Senecká hora near Pavlíkov stands 506 metres above sea level. Designed by Eugen Točík, it opened on 2 May 2015. It is 21.55 metres tall and has two viewing platforms, at 7.9 and 18.4 metres. From the top you can see the Rakovník basin, the Doupov and Ore Mountains and the Brdy hills. A 4.5-kilometre nature trail leads to the tower."
+   },
+   "foto": {
+    "soubor": "senecka-hora",
+    "autor": "Petr Kinšt",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Pavl%C3%ADkov_2024-06-08_Rozhledna.jpg"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/okoli-mesta/rozhledny/",
+    "https://cs.wikipedia.org/wiki/Senecká_hora_(rozhledna)"
+   ]
+  },
+  {
+   "id": "olesna",
+   "oblast": "okoli",
+   "kat": "hrady",
+   "lat": 50.13004,
+   "lon": 13.69698,
+   "vaha": 2,
+   "zastavka": 20,
+   "nazev": {
+    "cs": "Zámek Olešná",
+    "en": "Olešná chateau"
+   },
+   "text": {
+    "cs": "Zámek v Olešné vyrostl z tvrze, kterou si v roce 1507 postavil Jiří Birka z Násilé. Birka tu založil i pivovar a v Olešné se dnes znovu vaří pivo v minipivovaru. Tvrz později přestavěli na renesanční a pak barokní zámek. Od roku 1838 patřil Fürstenberkům, kteří ho využívali už jen k hospodaření. Na balkoně je erb rodu Meraviglia a sochy z bývalého francouzského parku stojí rozmístěné po obci. Zámek se opravuje. Z Rakovníka sem vede cyklostezka.",
+    "en": "Olešná chateau grew out of a fortified manor built in 1507 by Jiří Birka of Násilé. Birka also founded a brewery here, and beer is once again brewed in Olešná in a microbrewery. The manor was later rebuilt as a Renaissance and then a Baroque chateau. From 1838 it belonged to the Fürstenbergs, who used it only as a farm estate. The Meraviglia coat of arms adorns the balcony, and statues from the former French garden stand around the village. The chateau is being restored. A cycle path leads here from Rakovník."
+   },
+   "foto": {
+    "soubor": "olesna",
+    "autor": "Aktron",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Ole%C5%A1n%C3%A1%2C_z%C3%A1me%C4%8Dek.jpg"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/okoli-mesta/hrady-a-zamky/",
+    "https://cs.wikipedia.org/wiki/Olešná_(zámek)"
+   ]
+  },
+  {
+   "id": "luzna-muzeum",
+   "oblast": "okoli",
+   "kat": "pivo-vlaky",
+   "lat": 50.14582,
+   "lon": 13.77572,
+   "vaha": 3,
+   "zastavka": 60,
+   "nazev": {
+    "cs": "Železniční muzeum Lužná",
+    "en": "Lužná railway museum"
+   },
+   "text": {
+    "cs": "Největší železniční muzeum v Česku sídlí v bývalé výtopně Buštěhradské dráhy u nádraží Lužná u Rakovníka. Patří Českým drahám a vystavuje lokomotivy a vozy z různých období české železnice. Od nádraží můžete dojít k prameni Merkovka, tam a zpět je to asi 7 kilometrů.",
+    "en": "The largest railway museum in the Czech Republic occupies the former engine shed of the Buštěhrad Railway at Lužná u Rakovníka station. It belongs to Czech Railways and displays locomotives and carriages from different eras of Czech railway history. From the station you can walk to the Merkovka spring and back, about 7 kilometres in all."
+   },
+   "foto": {
+    "soubor": "luzna-muzeum",
+    "autor": "Dezidor",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:%C5%BDelezni%C4%8Dn%C3%AD_muzeum_Lu%C5%BEn%C3%A1_u_Rakovn%C3%ADka_%2831%29.jpg"
+   },
+   "zdroje": [
+    "https://cs.wikipedia.org/wiki/Železniční_muzeum_Lužná_u_Rakovníka",
+    "https://www.infocentrum-rakovnik.cz/volny-cas/tipy-na-vylety/"
+   ]
+  },
+  {
+   "id": "krusovice",
+   "oblast": "okoli",
+   "kat": "pivo-vlaky",
+   "lat": 50.17377,
+   "lon": 13.77039,
+   "vaha": 2,
+   "zastavka": 15,
+   "nazev": {
+    "cs": "Pivovar Krušovice",
+    "en": "Krušovice brewery"
+   },
+   "text": {
+    "cs": "Královský pivovar Krušovice vznikl v roce 1517 a patří k nejstarším v Česku. Od roku 2008 je součástí skupiny Heineken. Krušovice jsou také rodištěm malíře Václava Rabase. Jeho obrazy zdejší krajiny visí v Rabasově galerii v Rakovníku.",
+    "en": "The Krušovice Royal Brewery was founded in 1517 and is one of the oldest in the Czech Republic. Since 2008 it has been part of the Heineken group. Krušovice is also the birthplace of the painter Václav Rabas, whose landscapes of the area hang in the Rabas Gallery in Rakovník."
+   },
+   "foto": {
+    "soubor": "krusovice",
+    "autor": "VitVit",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Kru%C5%A1ovice_pivovar_3.jpg"
+   },
+   "zdroje": [
+    "https://cs.wikipedia.org/wiki/Královský_pivovar_Krušovice",
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/okoli-mesta/hrady-a-zamky/"
+   ]
+  },
+  {
+   "id": "mackova-hora",
+   "oblast": "okoli",
+   "kat": "priroda",
+   "lat": 50.15741,
+   "lon": 13.88048,
+   "vaha": 2,
+   "zastavka": 15,
+   "nazev": {
+    "cs": "Rozhledna Mackova hora",
+    "en": "Mackova hora lookout tower"
+   },
+   "text": {
+    "cs": "Ocelová rozhledna na Mackově hoře (488 m n. m.) stojí západně od Nového Strašecí. Věž vysokou 36 metrů postavil v roce 2000 mobilní operátor Eurotel a veřejnosti se otevřela 5. května 2001. Na vyhlídkovou plošinu ve výšce asi 21 metrů vede 98 schodů. Za dobré viditelnosti je odtud vidět Klínovec, Milešovka i Říp. Otevřeno bývá o víkendech v květnu, červnu a září a denně v červenci a srpnu.",
+    "en": "This steel lookout tower on Mackova hora (488 m) stands west of Nové Strašecí. The 36-metre tower was built in 2000 by the mobile operator Eurotel and opened to the public on 5 May 2001. A flight of 98 steps leads to the viewing platform about 21 metres up. On a clear day you can see Klínovec, Milešovka and Říp. It is usually open at weekends in May, June and September and daily in July and August."
+   },
+   "foto": {
+    "soubor": "mackova-hora",
+    "autor": "VitVit",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Mackova_hora.JPG"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/okoli-mesta/rozhledny/",
+    "https://cs.wikipedia.org/wiki/Mackova_hora_(rozhledna)"
+   ]
+  },
+  {
+   "id": "nove-straseci",
+   "oblast": "okoli",
+   "kat": "muzea",
+   "lat": 50.15274,
+   "lon": 13.90246,
+   "vaha": 1,
+   "zastavka": 30,
+   "nazev": {
+    "cs": "Muzeum Nové Strašecí",
+    "en": "Nové Strašecí museum"
+   },
+   "text": {
+    "cs": "Muzeum v Novém Strašecí je pobočkou rakovnického Muzea T. G. M. a sídlí v ulici U Školy. Jeho expozice se jmenuje Keltové na Rakovnicku. Z města vede naučná stezka Novostrašecko dlouhá 12 kilometrů a rozhledna na Mackově hoře je odtud necelé dva kilometry.",
+    "en": "The museum in Nové Strašecí is a branch of the T. G. M. Museum in Rakovník, on U Školy Street. Its exhibition is called The Celts in the Rakovník Region. The 12-kilometre Novostrašecko nature trail starts in the town, and the Mackova hora lookout tower is less than two kilometres away."
+   },
+   "foto": {
+    "soubor": "nove-straseci",
+    "autor": "VitVit",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Stra%C5%A1ec%C3%AD%2C_muzeum.JPG"
+   },
+   "zdroje": [
+    "https://cs.wikipedia.org/wiki/Muzeum_Nové_Strašecí",
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/okoli-mesta/naucne-stezky/"
+   ]
+  },
+  {
+   "id": "kounovske-rady",
+   "oblast": "okoli",
+   "kat": "priroda",
+   "lat": 50.22386,
+   "lon": 13.69576,
+   "vaha": 3,
+   "zastavka": 30,
+   "nazev": {
+    "cs": "Kounovské kamenné řady",
+    "en": "Kounov stone rows"
+   },
+   "text": {
+    "cs": "Na náhorní plošině Rovina nad Kounovem leží tisíce kamenů v řadách dlouhých stovky metrů. Upozornil na ně v roce 1934 učitel Antonín Patejdl. Účel řad zůstává nejasný. Datují se zhruba do 7. století před naším letopočtem a vykládají se jako pravěká observatoř, kultovní místo nebo hranice polí. Největší kámen, přezdívaný Gibbon, váží kolem šesti tun. Od nádraží Mutějovice vede naučná stezka dlouhá 4,3 kilometru s 11 zastávkami.",
+    "en": "On the Rovina plateau above Kounov, thousands of stones lie in rows hundreds of metres long. The teacher Antonín Patejdl drew attention to them in 1934. Their purpose is still unclear. They are dated to around the 7th century BC and have been explained as a prehistoric observatory, a ritual site or field boundaries. The largest stone, nicknamed Gibbon, weighs about six tonnes. A 4.3-kilometre nature trail with 11 stops starts at Mutějovice station."
+   },
+   "foto": {
+    "soubor": "kounovske-rady",
+    "autor": "Karelj",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Kounov_kamenn%C3%A9_%C5%99ady_4.jpg"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/okoli-mesta/naucne-stezky/",
+    "https://cs.wikipedia.org/wiki/Kounovské_kamenné_řady"
+   ]
+  },
+  {
+   "id": "dzban",
+   "oblast": "okoli",
+   "kat": "hrady",
+   "lat": 50.21472,
+   "lon": 13.71442,
+   "vaha": 2,
+   "zastavka": 20,
+   "nazev": {
+    "cs": "Zřícenina hradu Džbán",
+    "en": "Džbán Castle ruins"
+   },
+   "text": {
+    "cs": "Ze středověkého hradu Džbán, nejspíš královského loveckého a strážního, zůstal hlavně mohutný příkop a skromné zbytky zdí. Stojí na ostrožně nad soutěskou Ve Vratech, 600 metrů jihovýchodně od nádraží Mutějovice. Váže se k němu řada pověstí. Zřícenina je volně přístupná.",
+    "en": "Of the medieval castle of Džbán, probably a royal hunting lodge and watch post, mainly a massive moat and scant remains of walls survive. It stands on a spur above the Ve Vratech gorge, 600 metres south-east of Mutějovice station. Many local legends are tied to it. The ruins are freely accessible."
+   },
+   "foto": {
+    "soubor": "dzban",
+    "autor": "ŠJů",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:D%C5%BEb%C3%A1n%2C_z%C5%99%C3%ADcenina%2C_z%C3%A1padn%C3%AD_ze%C4%8F.jpg"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/okoli-mesta/hrady-a-zamky/",
+    "https://cs.wikipedia.org/wiki/Džbán_(hrad,_okres_Rakovník)"
+   ]
+  },
+  {
+   "id": "pravda",
+   "oblast": "okoli",
+   "kat": "hrady",
+   "lat": 50.24111,
+   "lon": 13.71139,
+   "vaha": 2,
+   "zastavka": 20,
+   "nazev": {
+    "cs": "Zřícenina hradu Pravda",
+    "en": "Pravda Castle ruins"
+   },
+   "text": {
+    "cs": "Zřícenina hradu Pravda z 16. století stojí 481 metrů nad mořem u Domoušic a Pnětluk. Hrad je postavený z bíložluté opuky. O hradu se vypráví mnoho pověstí a nedaleko leží Čertův kámen. Na zříceninu se dostanete kdykoli, vstup je volný.",
+    "en": "The 16th-century ruins of Pravda Castle stand 481 metres above sea level near Domoušice and Pnětluky. The castle is built of whitish-yellow marlstone. Many legends are told about it, and the Devil's Stone lies nearby. You can visit the ruins at any time, free of charge."
+   },
+   "foto": {
+    "soubor": "pravda",
+    "autor": "ŠJů",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Pravda%2C_vstupn%C3%AD_l%C3%A1vka_%2801%29.jpg"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/okoli-mesta/hrady-a-zamky/",
+    "https://cs.wikipedia.org/wiki/Pravda_(hrad)"
+   ]
+  },
+  {
+   "id": "kolesovka",
+   "oblast": "okoli",
+   "kat": "pivo-vlaky",
+   "lat": 50.13568,
+   "lon": 13.60382,
+   "vaha": 1,
+   "zastavka": 10,
+   "nazev": {
+    "cs": "Kolešovka",
+    "en": "Kolešovka railway"
+   },
+   "text": {
+    "cs": "Kolešovka je místní železniční trať z Rakovníka do Kolešovic, která vede chmelařským krajem kolem Kněževsi. Ve vybrané dny po ní jezdí historické vlaky. Termíny jízd se každý rok mění, ověřte si je v informačním centru.",
+    "en": "Kolešovka is the local branch line from Rakovník to Kolešovice, running through the hop-growing country around Kněževes. Historic trains run on it on selected days. The dates change every year, so check them at the information centre."
+   },
+   "foto": {
+    "soubor": "kolesovka",
+    "autor": "ŠJů",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:N%C3%A1dra%C5%BE%C3%AD_Kole%C5%A1ovice%2C_motorov%C3%BD_v%C5%AFz_na_lince_X560_%2801%29.jpg"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/volny-cas/tipy-na-vylety/"
+   ]
+  },
+  {
+   "id": "svaty-hubert",
+   "oblast": "okoli",
+   "kat": "hrady",
+   "lat": 50.07095,
+   "lon": 13.51202,
+   "vaha": 2,
+   "zastavka": 15,
+   "nazev": {
+    "cs": "Lovecký zámeček Svatý Hubert",
+    "en": "St Hubert hunting lodge"
+   },
+   "text": {
+    "cs": "Lovecký zámeček Svatý Hubert stojí v lesích u obce Drahouš a od roku 1965 je kulturní památkou. Nedaleko je kámen svatého Huberta, patrona myslivců, ke kterému se váže pověst. Z Jesenice sem vede okružní trasa dlouhá asi 12 kilometrů, která jde i kolem Velkého rybníka.",
+    "en": "The St Hubert hunting lodge stands in the forests near the village of Drahouš and has been a listed monument since 1965. Nearby is the stone of St Hubert, patron saint of hunters, which has its own legend. A circular route of about 12 kilometres leads here from Jesenice, passing the Velký rybník pond."
+   },
+   "foto": {
+    "soubor": "svaty-hubert",
+    "autor": "Krabat77",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Svat%C3%BD_Hubert_-_loveck%C3%BD_z%C3%A1me%C4%8Dek_%282%29.JPG"
+   },
+   "zdroje": [
+    "https://cs.wikipedia.org/wiki/Svatý_Hubert_(zámek)",
+    "https://www.infocentrum-rakovnik.cz/volny-cas/tipy-na-vylety/"
+   ]
+  },
+  {
+   "id": "tobiasuv-vrch",
+   "oblast": "okoli",
+   "kat": "priroda",
+   "lat": 50.1323,
+   "lon": 13.4956,
+   "vaha": 2,
+   "zastavka": 15,
+   "nazev": {
+    "cs": "Rozhledna Tobiášův vrch",
+    "en": "Tobiášův vrch lookout tower"
+   },
+   "text": {
+    "cs": "Pět kilometrů severně od Jesenice se od roku 1999 tyčí rozhledna na Tobiášově vrchu. Věž měří 48 metrů a na vyhlídkovou plošinu ve výšce 25 metrů vede 136 schodů. Při jasném počasí dohlédnete na Krušné hory i na Fichtelberg v Německu.",
+    "en": "Five kilometres north of Jesenice, the lookout tower on Tobiášův vrch has stood since 1999. The tower is 48 metres tall, and 136 steps lead to the viewing platform at 25 metres. On a clear day you can see the Ore Mountains and the Fichtelberg in Germany."
+   },
+   "foto": {
+    "soubor": "tobiasuv-vrch",
+    "autor": "Jiří Sedláček",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Overview_of_observation_tower_of_Tobi%C3%A1%C5%A1%C5%AFv_vrch_near_Ho%C5%99ovi%C4%8Dky%2C_Rakovn%C3%ADk_District.jpg"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/okoli-mesta/rozhledny/"
+   ]
+  }
+ ]
+}
