@@ -48,8 +48,8 @@ img { max-width: 100%; }
 [hidden] { display: none !important; }
 .skryte { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 :focus-visible { outline: 3px solid var(--kobalt); outline-offset: 2px; border-radius: 6px; }
-/* Nadpisy a panel dostávají fokus jen ze skriptu (kvůli čtečkám), rámeček u nich nepotřebujeme. */
-[tabindex="-1"]:focus { outline: none; }
+/* Nadpis detailu dostává fokus jen ze skriptu (kvůli čtečkám), rámeček u něj nepotřebujeme. */
+h2[tabindex="-1"]:focus { outline: none; }
 
 .preskocit {
   position: fixed; left: 12px; top: -60px; z-index: 100;
