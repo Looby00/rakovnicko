@@ -40,10 +40,15 @@
    "en": "Nature and lookouts",
    "barva": "#4F7A3A"
   },
-  "pivo-vlaky": {
-   "cs": "Pivo a železnice",
-   "en": "Beer and railways",
+  "pivo": {
+   "cs": "Pivo",
+   "en": "Beer",
    "barva": "#B07514"
+  },
+  "zeleznice": {
+   "cs": "Železnice",
+   "en": "Railways",
+   "barva": "#3F5F7A"
   }
  },
  "mista": [
@@ -80,6 +85,114 @@
      "delka": 47
     }
    }
+  },
+  {
+   "id": "dum-husovo-54",
+   "oblast": "mesto",
+   "kat": "pamatky",
+   "lat": 50.10475,
+   "lon": 13.72745,
+   "vaha": 1,
+   "zastavka": 3,
+   "nazev": {
+    "cs": "Měšťanský dům čp. 54",
+    "en": "Burgher house No. 54"
+   },
+   "text": {
+    "cs": "Zelený dům se sluncem ve štítu patří k nejcennějším domům ve městě. Postavili ho v pozdní gotice v 15. století, z té doby pochází zadní část s napůl zahloubeným sklepem. Později ho přestavěli renesančně a barokně a dnešní raně klasicistní průčelí dostal na konci 18. století. Je kulturní památkou.",
+    "en": "The green house with a sun in its gable is one of the most valuable houses in town. It was built in the late Gothic period in the 15th century; the rear part with a half-sunken cellar survives from that time. It was later remodelled in the Renaissance and Baroque styles, and the present early Neoclassical front dates from the end of the 18th century. It is a listed cultural monument."
+   },
+   "foto": {
+    "soubor": "dum-husovo-54",
+    "autor": "ŠJů",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Husovo_n%C3%A1m%C4%9Bst%C3%AD_54.jpg"
+   },
+   "zdroje": [
+    "https://pamatkovykatalog.cz/"
+   ]
+  },
+  {
+   "id": "dum-husovo-55",
+   "oblast": "mesto",
+   "kat": "pamatky",
+   "lat": 50.10485,
+   "lon": 13.72752,
+   "vaha": 1,
+   "zastavka": 3,
+   "nazev": {
+    "cs": "Měšťanský dům čp. 55",
+    "en": "Burgher house No. 55"
+   },
+   "text": {
+    "cs": "Nárožní dům se dvěma štíty má středověký původ, nejstarší jsou jeho sklepy. V 16. století ho upravili do renesanční podoby se dvěma členitými štíty. Dnešní vzhled mu dala novorenesanční přestavba v 80. letech 19. století, dvorní křídlo přibylo v letech 1914–1915. Je kulturní památkou.",
+    "en": "This corner house with two gables is medieval in origin; its cellars are the oldest part. In the 16th century it was given a Renaissance form with two ornate gables. Its present look comes from a Neo-Renaissance rebuilding in the 1880s, and the courtyard wing was added in 1914–1915. It is a listed cultural monument."
+   },
+   "foto": {
+    "soubor": "dum-husovo-55",
+    "autor": "ŠJů",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Husovo_n%C3%A1m%C4%9Bst%C3%AD_55.jpg"
+   },
+   "zdroje": [
+    "https://pamatkovykatalog.cz/"
+   ]
+  },
+  {
+   "id": "dum-vysoka-81",
+   "oblast": "mesto",
+   "kat": "pamatky",
+   "lat": 50.10505,
+   "lon": 13.72774,
+   "vaha": 1,
+   "zastavka": 3,
+   "nazev": {
+    "cs": "Měšťanský dům čp. 81",
+    "en": "Burgher house No. 81"
+   },
+   "text": {
+    "cs": "Dům na severozápadním rohu náměstí, na nároží ulic Vysoká a Palackého, je středověkého původu s barokními a klasicistními úpravami. Pro podobu náměstí je důležitý svou polohou. I přes novodobé úpravy si zachoval velkou část původní podoby s mnoha historickými detaily. Na domě je pamětní deska violisty Jiřího Herolda. Je kulturní památkou.",
+    "en": "This house on the north-west corner of the square, where Vysoká and Palackého streets meet, is medieval in origin with Baroque and Neoclassical alterations. Its position makes it important for the look of the square. Despite modern changes it keeps much of its original form and many historic details. A plaque on the house commemorates the violist Jiří Herold. It is a listed cultural monument."
+   },
+   "foto": {
+    "soubor": "dum-vysoka-81",
+    "autor": "ŠJů",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Vysok%C3%A1_81,_Palack%C3%A9ho,_z_Husova_n%C3%A1m%C4%9Bst%C3%AD.jpg"
+   },
+   "zdroje": [
+    "https://pamatkovykatalog.cz/"
+   ]
+  },
+  {
+   "id": "dum-vysoka-83",
+   "oblast": "mesto",
+   "kat": "pamatky",
+   "lat": 50.10538,
+   "lon": 13.72802,
+   "vaha": 1,
+   "zastavka": 3,
+   "nazev": {
+    "cs": "Měšťanský dům čp. 83",
+    "en": "Burgher house No. 83"
+   },
+   "text": {
+    "cs": "Dům ve Vysoké ulici je nejspíš pozdně barokní, jeho sklepy mohou být starší. V první polovině 19. století ho výrazně přestavěli v klasicistním slohu. Patří k hodnotné zástavbě historického jádra města a je kulturní památkou.",
+    "en": "This house on Vysoká Street is probably late Baroque, though its cellars may be older. In the first half of the 19th century it was substantially rebuilt in the Neoclassical style. It is a valuable part of the historic town centre and a listed cultural monument."
+   },
+   "foto": {
+    "soubor": "dum-vysoka-83",
+    "autor": "Sovicka169",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Vysok%C3%A1_83.jpg"
+   },
+   "zdroje": [
+    "https://pamatkovykatalog.cz/"
+   ]
   },
   {
    "id": "radnice",
@@ -154,7 +267,26 @@
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/pamatky-1/",
     "https://cs.wikipedia.org/wiki/Mariánský_sloup_(Rakovník)"
-   ]
+   ],
+   "kdysi": {
+    "soubor": "mariansky-sloup",
+    "w": 1000,
+    "h": 1660,
+    "obdobi": {
+     "cs": "začátek 20. století (odhad)",
+     "en": "early 20th century (estimate)"
+    },
+    "stary": {
+     "autor": "z archivu Jiřího Petrboka"
+    },
+    "dnes": {
+     "autor": "Michielverbeek",
+     "rok": "2022",
+     "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovnik,_souso%C5%A1%C3%AD_Panny_Marie_Dm13972-2-2724_IMG_2804_2022-08-02_19.52.jpg",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   }
   },
   {
    "id": "kostel-sv-bartolomeje",
@@ -188,28 +320,6 @@
      "soubor": "media/audio/kostel-sv-bartolomeje.mp3",
      "delka": 39
     }
-   },
-   "kdysi": {
-    "soubor": "kostel-sv-bartolomeje",
-    "w": 1200,
-    "h": 796,
-    "obdobi": {
-     "cs": "kresba Karla Liebschera kolem roku 1900, pohled přes náměstí",
-     "en": "drawing by Karel Liebscher from around 1900, view across the square"
-    },
-    "stary": {
-     "autor": "Karel Liebscher, sbírka Rabasovy galerie",
-     "rok": "kolem 1900",
-     "zdroj": "https://commons.wikimedia.org/wiki/File:Liebscher,_Karel_-_Rakovn%C3%ADk,_n%C3%A1m%C4%9Bst%C3%AD_(1900).jpg",
-     "licence": "volné dílo"
-    },
-    "dnes": {
-     "autor": "ŠJů",
-     "rok": "2021",
-     "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Husovo_n%C3%A1m%C4%9Bst%C3%AD,_mari%C3%A1nsk%C3%BD_sloup_a_kostel.jpg",
-     "licence": "CC BY 4.0",
-     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/deed.cs"
-    }
    }
   },
   {
@@ -238,7 +348,25 @@
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/pamatky-1/",
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/rakovnicka-11/zakosteli/"
-   ]
+   ],
+   "kdysi": {
+    "soubor": "zvonice",
+    "w": 1000,
+    "h": 1709,
+    "obdobi": {
+     "cs": "počátek 20. století (odhad)",
+     "en": "early 20th century (estimate)"
+    },
+    "stary": {
+     "autor": "z archivu Jiřího Petrboka"
+    },
+    "dnes": {
+     "autor": "ŠJů",
+     "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Velk%C3%A1_zvonice,_od_%C5%BDi%C5%BEkova_n%C3%A1m%C4%9Bst%C3%AD.jpg",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   }
   },
   {
    "id": "pieta",
@@ -436,28 +564,6 @@
     "cs": {
      "soubor": "media/audio/vysoka-brana.mp3",
      "delka": 32
-    }
-   },
-   "kdysi": {
-    "soubor": "vysoka-brana",
-    "w": 1000,
-    "h": 1837,
-    "obdobi": {
-     "cs": "fotografie kolem roku 1927",
-     "en": "photograph from around 1927"
-    },
-    "stary": {
-     "autor": "neznámý autor, sbírka Riksantikvarieämbetet",
-     "rok": "kolem 1927",
-     "zdroj": "https://commons.wikimedia.org/wiki/File:High_Gate_in_Rakovn%C3%ADk,_Bohemia,_the_Czech_Republic_(4562655187).jpg",
-     "licence": "volné dílo"
-    },
-    "dnes": {
-     "autor": "Milan Zahn",
-     "rok": "2014",
-     "zdroj": "https://commons.wikimedia.org/wiki/File:Vysok%C3%A1_br%C3%A1na_01.JPG",
-     "licence": "CC BY-SA 3.0",
-     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.cs"
     }
    }
   },
@@ -709,7 +815,7 @@
   {
    "id": "pivovar-rakovnik",
    "oblast": "mesto",
-   "kat": "pivo-vlaky",
+   "kat": "pivo",
    "lat": 50.1058,
    "lon": 13.726,
    "vaha": 2,
@@ -1049,7 +1155,7 @@
   {
    "id": "luzna-muzeum",
    "oblast": "okoli",
-   "kat": "pivo-vlaky",
+   "kat": "zeleznice",
    "lat": 50.14582,
    "lon": 13.77572,
    "vaha": 3,
@@ -1077,7 +1183,7 @@
   {
    "id": "krusovice",
    "oblast": "okoli",
-   "kat": "pivo-vlaky",
+   "kat": "pivo",
    "lat": 50.17377,
    "lon": 13.77039,
    "vaha": 2,
@@ -1245,7 +1351,7 @@
   {
    "id": "kolesovka",
    "oblast": "okoli",
-   "kat": "pivo-vlaky",
+   "kat": "zeleznice",
    "lat": 50.13568,
    "lon": 13.60382,
    "vaha": 1,

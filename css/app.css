@@ -225,11 +225,11 @@ html[data-panel="cely"] .mapa-tl, html[data-panel="cely"] .maplibregl-ctrl-top-r
 
 /* Detail místa */
 .posuvnik { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding-bottom: calc(28px + var(--dolni)); }
-.detail-foto { position: relative; margin: 2px 12px 0; border-radius: 16px; overflow: hidden; aspect-ratio: 3 / 2; background: var(--papir); }
-.detail-foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.detail-foto { position: relative; margin: 2px 12px 0; border-radius: 16px; overflow: hidden; background: var(--papir); }
+.detail-foto img { width: 100%; height: auto; max-height: 72vh; max-height: 72dvh; object-fit: contain; display: block; }
 .srovnani-obal { margin: 0; }
-.detail-foto.srovnani { aspect-ratio: var(--ar); touch-action: pan-y; user-select: none; -webkit-user-select: none; cursor: ew-resize; background: #1d222b; }
-.srovnani img { position: absolute; inset: 0; object-position: 50% 0; pointer-events: none; -webkit-user-drag: none; }
+.detail-foto.srovnani { aspect-ratio: var(--ar); width: min(calc(100% - 24px), calc(72vh * var(--ar)), calc(72dvh * var(--ar))); margin: 2px auto 0; touch-action: pan-y; user-select: none; -webkit-user-select: none; cursor: ew-resize; background: #1d222b; }
+.srovnani img { position: absolute; inset: 0; width: 100%; height: 100%; max-height: none; object-fit: contain; pointer-events: none; -webkit-user-drag: none; }
 .srovnani .sr-kdysi { clip-path: inset(0 calc(100% - var(--p)) 0 0); }
 .sr-cara { position: absolute; top: 0; bottom: 0; left: var(--p); width: 3px; margin-left: -1.5px; background: #fff; box-shadow: 0 0 0 1px rgb(0 0 0 / 0.2); pointer-events: none; }
 .sr-jezdec {
@@ -238,12 +238,6 @@ html[data-panel="cely"] .mapa-tl, html[data-panel="cely"] .maplibregl-ctrl-top-r
 }
 .sr-jezdec svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 .sr-jezdec:focus-visible { outline: 3px solid var(--kobalt); outline-offset: 3px; }
-.sr-stitek {
-  position: absolute; bottom: 10px; padding: 3px 10px; border-radius: 999px; background: rgb(17 21 28 / 0.72); color: #fff;
-  font-size: 13px; font-weight: 600; pointer-events: none; transition: opacity 0.2s;
-}
-.sr-stitek.vlevo { left: 10px; }
-.sr-stitek.vpravo { right: 10px; }
 .sr-obdobi { margin: 8px 18px 0; font-size: 13.5px; line-height: 1.45; color: var(--inkoust-2); }
 .sr-obdobi strong { font-weight: 600; color: var(--inkoust); }
 .kulate {
@@ -391,6 +385,5 @@ html[data-panel="cely"] .mapa-tl, html[data-panel="cely"] .maplibregl-ctrl-top-r
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .sr-stitek { transition: none; }
-  *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+    *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
 }

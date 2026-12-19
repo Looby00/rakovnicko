@@ -180,7 +180,6 @@ function nastavJmenoZnacky(tl, nazev) {
 }
 
 function ikonaMista(m) {
-  if (m.id === "luzna-muzeum" || m.id === "kolesovka") return "i-vlak";
   return `i-${m.kat}`;
 }
 
@@ -578,7 +577,7 @@ function vykresliSeznam() {
     const kat = stav.data.kategorie[m.kat];
     const zvuk = m.audio ? `<svg role="img" aria-label="${esc(t("maZvuk"))}"><title>${esc(t("maZvuk"))}</title><use href="#i-sluchatka"/></svg>` : "";
     return `<li><button class="polozka" type="button" data-id="${m.id}">
-      <img src="media/foto/${m.foto.soubor}-s.webp" alt="" width="64" height="64" loading="lazy" decoding="async">
+      <img src="${nahledMista(m)}" alt="" width="64" height="64" loading="lazy" decoding="async">
       <span><span class="polozka-nazev">${esc(z(m.nazev))}</span>
       <span class="polozka-meta"><i class="dlazdicka" style="--k:${kat.barva}"></i>${esc(z(kat))}${zvuk}</span></span>
       <span class="polozka-vzdal">${esc(textVzdalenosti(m))}</span>
@@ -610,9 +609,15 @@ function navigaceUrl(m) {
   return `https://www.google.com/maps/dir/?api=1&destination=${m.lat},${m.lon}&travelmode=${rezim}`;
 }
 
+// Náhled v seznamu ukazuje stejnou fotku jako detail místa.
+function nahledMista(m) {
+  return m.kdysi ? `media/kdysi/${m.kdysi.soubor}-dnes-s.webp` : `media/foto/${m.foto.soubor}-s.webp`;
+}
+
 function nazevZdroje(url) {
   const host = new URL(url).hostname;
   if (host.includes("infocentrum-rakovnik")) return "Infocentrum Rakovník";
+  if (host.includes("pamatkovykatalog")) return aktualniJazyk() === "cs" ? "Památkový katalog NPÚ" : "NPÚ heritage catalogue";
   if (host.includes("wikipedia")) return aktualniJazyk() === "cs" ? "Wikipedie" : "Wikipedia";
   return host.replace(/^www\./, "");
 }
@@ -695,19 +700,17 @@ function kreditySrovnani(k) {
 
 function srovnaniHtml(m) {
   const k = m.kdysi;
-  // Vysoké snímky (radnice, Vysoká brána) by v panelu zabraly celou výšku, proto nejvýš 7 : 10, ořízne se spodek.
-  const pomer = Math.max(k.w / k.h, 0.7);
+  // Snímek se ukazuje celý, v přesném poměru stran. Výšku hlídá CSS.
+  const pomer = k.w / k.h;
   const nazev = esc(z(m.nazev));
   return `<figure class="srovnani-obal">
     <div class="detail-foto srovnani" style="--ar:${pomer.toFixed(4)};--p:50%">
-      <img class="sr-dnes" src="media/kdysi/${k.soubor}-dnes.webp" alt="${nazev}, ${esc(t("dnes").toLowerCase())} (${esc(k.dnes.rok)})" decoding="async" draggable="false">
+      <img class="sr-dnes" src="media/kdysi/${k.soubor}-dnes.webp" alt="${nazev}, ${esc(t("dnes").toLowerCase())}" decoding="async" draggable="false">
       <img class="sr-kdysi" src="media/kdysi/${k.soubor}-kdysi.webp" alt="${nazev}, ${esc(z(k.obdobi))}" decoding="async" draggable="false">
       <div class="sr-cara" aria-hidden="true"></div>
       <div class="sr-jezdec" role="slider" tabindex="0" aria-label="${esc(t("srovnani"))}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="${esc(t("srovnaniHodnota", 50))}">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg>
       </div>
-      <span class="sr-stitek vlevo">${esc(t("kdysi"))}</span>
-      <span class="sr-stitek vpravo">${esc(t("dnes"))} · ${esc(k.dnes.rok)}</span>
       ${zpetHtml()}
     </div>
     <figcaption class="sr-obdobi"><strong>${esc(t("historickySnimek"))}:</strong> ${esc(z(k.obdobi))}</figcaption>
@@ -717,7 +720,6 @@ function srovnaniHtml(m) {
 function zalozSrovnani(sr) {
   if (!sr) return;
   const jezdec = sr.querySelector(".sr-jezdec");
-  const [stL, stP] = sr.querySelectorAll(".sr-stitek");
   const klidne = matchMedia("(prefers-reduced-motion: reduce)").matches;
   let p = 50, animace = 0, tah = null;
   const nastav = (v) => {
@@ -726,8 +728,6 @@ function zalozSrovnani(sr) {
     const r = Math.round(p);
     jezdec.setAttribute("aria-valuenow", r);
     jezdec.setAttribute("aria-valuetext", t("srovnaniHodnota", r));
-    stL.style.opacity = p > 18 ? 1 : 0;
-    stP.style.opacity = p < 82 ? 1 : 0;
   };
   const jed = (cil, ms = 300) => {
     cancelAnimationFrame(animace);
@@ -977,7 +977,7 @@ function vykresliPruvodce({ letet = true } = {}) {
     const m = stav.podleId.get(o.ids[k]);
     stav.vybrane = m.id;
     obsah = `<button class="pruvodce-karta" type="button" data-akce="detail" data-id="${m.id}">
-        <img src="media/foto/${m.foto.soubor}-s.webp" alt="" width="96" height="96">
+        <img src="${nahledMista(m)}" alt="" width="96" height="96">
         <span><span class="pruvodce-nazev">${esc(z(m.nazev))}</span><span class="pruvodce-usek">${esc(t("odPredchozi", vzdalenost, kolo, k === 1))}</span></span>
       </button>
       ${prehravacHtml(m)}
