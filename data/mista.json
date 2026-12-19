@@ -12,6 +12,13 @@
   "text": {
    "cs": "Trasy začínají u Městského informačního centra na Husově náměstí 167, vchod je ze Žižkova náměstí. Otevřeno je ve všední dny od 9 do 17 hodin. O víkendu poradí pobočka v roubence Lechnýřovna, která má otevřeno každý den od 10 do 12 a od 13 do 17 hodin.",
    "en": "Routes start at the Town Information Centre, Husovo náměstí 167, entered from Žižkovo náměstí. It is open on weekdays from 9 am to 5 pm. At weekends, ask at its branch in the Lechnýřovna log house, open daily from 10 am to noon and from 1 pm to 5 pm."
+  },
+  "foto": {
+   "soubor": "infocentrum",
+   "autor": "Zdenek952",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "zdroj": "https://commons.wikimedia.org/wiki/File:Pam%C4%9Btn%C3%AD_deska_v_okr._Rakovn%C3%ADk.jpg"
   }
  },
  "kategorie": {
@@ -59,6 +66,7 @@
    "lat": 50.10447,
    "lon": 13.72935,
    "vaha": 3,
+   "poradi": 1,
    "zastavka": 8,
    "nazev": {
     "cs": "Husovo náměstí",
@@ -93,6 +101,7 @@
    "lat": 50.10475,
    "lon": 13.72745,
    "vaha": 1,
+   "poradi": 22,
    "zastavka": 3,
    "nazev": {
     "cs": "Měšťanský dům čp. 54",
@@ -120,6 +129,7 @@
    "lat": 50.10485,
    "lon": 13.72752,
    "vaha": 1,
+   "poradi": 23,
    "zastavka": 3,
    "nazev": {
     "cs": "Měšťanský dům čp. 55",
@@ -147,6 +157,7 @@
    "lat": 50.10505,
    "lon": 13.72774,
    "vaha": 1,
+   "poradi": 24,
    "zastavka": 3,
    "nazev": {
     "cs": "Měšťanský dům čp. 81",
@@ -174,6 +185,7 @@
    "lat": 50.10538,
    "lon": 13.72802,
    "vaha": 1,
+   "poradi": 25,
    "zastavka": 3,
    "nazev": {
     "cs": "Měšťanský dům čp. 83",
@@ -201,6 +213,7 @@
    "lat": 50.10419,
    "lon": 13.7287,
    "vaha": 2,
+   "poradi": 2,
    "zastavka": 4,
    "nazev": {
     "cs": "Radnice",
@@ -223,8 +236,8 @@
    ],
    "kdysi": {
     "soubor": "radnice",
-    "w": 1300,
-    "h": 1996,
+    "w": 1200,
+    "h": 1695,
     "obdobi": {
      "cs": "AI rekonstrukce podoby radnice v 18. století",
      "en": "AI reconstruction of the town hall as it may have looked in the 18th century"
@@ -233,11 +246,11 @@
      "autor": "Jiří Petrbok za pomocí AI"
     },
     "dnes": {
-     "autor": "Michielverbeek",
-     "rok": "2022",
-     "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovnik,_stadhuis_Dm35820-2-2712_IMG_2774_2022-08-02_19.23.jpg",
-     "licence": "CC BY-SA 4.0",
-     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.cs"
+     "autor": "H2k4",
+     "rok": "2010",
+     "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_radnice.JPG",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    }
   },
@@ -248,6 +261,7 @@
    "lat": 50.10403,
    "lon": 13.7311,
    "vaha": 2,
+   "poradi": 8,
    "zastavka": 3,
    "nazev": {
     "cs": "Mariánský sloup",
@@ -295,6 +309,7 @@
    "lat": 50.1037,
    "lon": 13.7334,
    "vaha": 3,
+   "poradi": 4,
    "zastavka": 8,
    "nazev": {
     "cs": "Kostel sv. Bartoloměje",
@@ -329,6 +344,7 @@
    "lat": 50.10398,
    "lon": 13.73315,
    "vaha": 2,
+   "poradi": 7,
    "zastavka": 3,
    "nazev": {
     "cs": "Zvonice u sv. Bartoloměje",
@@ -351,8 +367,8 @@
    ],
    "kdysi": {
     "soubor": "zvonice",
-    "w": 1000,
-    "h": 1709,
+    "w": 1220,
+    "h": 1692,
     "obdobi": {
      "cs": "počátek 20. století (odhad)",
      "en": "early 20th century (estimate)"
@@ -361,10 +377,11 @@
      "autor": "z archivu Jiřího Petrboka"
     },
     "dnes": {
-     "autor": "ŠJů",
-     "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Velk%C3%A1_zvonice,_od_%C5%BDi%C5%BEkova_n%C3%A1m%C4%9Bst%C3%AD.jpg",
-     "licence": "CC BY-SA 3.0",
-     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+     "autor": "Hedvika Šimková",
+     "rok": "2022",
+     "zdroj": "https://commons.wikimedia.org/wiki/File:Zvonice_Rakovn%C3%ADk_01.jpg",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    }
   },
@@ -375,6 +392,7 @@
    "lat": 50.10361,
    "lon": 13.73301,
    "vaha": 2,
+   "poradi": 18,
    "zastavka": 4,
    "nazev": {
     "cs": "Pieta z rakovnické mozaiky",
@@ -402,6 +420,7 @@
    "lat": 50.10364,
    "lon": 13.73438,
    "vaha": 3,
+   "poradi": 3,
    "zastavka": 5,
    "nazev": {
     "cs": "Pražská brána",
@@ -456,6 +475,7 @@
    "lat": 50.10348,
    "lon": 13.734,
    "vaha": 3,
+   "poradi": 9,
    "zastavka": 8,
    "nazev": {
     "cs": "Muzeum T. G. M.",
@@ -484,6 +504,7 @@
    "lat": 50.10435,
    "lon": 13.73321,
    "vaha": 1,
+   "poradi": 14,
    "zastavka": 3,
    "nazev": {
     "cs": "Gymnázium Zikmunda Wintra",
@@ -511,6 +532,7 @@
    "lat": 50.10455,
    "lon": 13.73411,
    "vaha": 2,
+   "poradi": 17,
    "zastavka": 5,
    "nazev": {
     "cs": "Roubenka Lechnýřovna",
@@ -539,6 +561,7 @@
    "lat": 50.10587,
    "lon": 13.73188,
    "vaha": 3,
+   "poradi": 5,
    "zastavka": 8,
    "nazev": {
     "cs": "Vysoká brána",
@@ -574,6 +597,7 @@
    "lat": 50.10596,
    "lon": 13.73038,
    "vaha": 2,
+   "poradi": 11,
    "zastavka": 4,
    "nazev": {
     "cs": "Dům U Samsona",
@@ -602,6 +626,7 @@
    "lat": 50.1061,
    "lon": 13.73,
    "vaha": 3,
+   "poradi": 10,
    "zastavka": 6,
    "nazev": {
     "cs": "Rabasova galerie a synagoga",
@@ -630,6 +655,7 @@
    "lat": 50.0993,
    "lon": 13.7438,
    "vaha": 2,
+   "poradi": 16,
    "zastavka": 8,
    "nazev": {
     "cs": "Židovský hřbitov",
@@ -658,6 +684,7 @@
    "lat": 50.10213,
    "lon": 13.73308,
    "vaha": 2,
+   "poradi": 12,
    "zastavka": 3,
    "nazev": {
     "cs": "Sokolovna",
@@ -708,6 +735,7 @@
    "lat": 50.10278,
    "lon": 13.7314,
    "vaha": 1,
+   "poradi": 13,
    "zastavka": 3,
    "nazev": {
     "cs": "Tylovo divadlo",
@@ -735,6 +763,7 @@
    "lat": 50.1024,
    "lon": 13.7346,
    "vaha": 2,
+   "poradi": 15,
    "zastavka": 8,
    "nazev": {
     "cs": "Čermákovy sady",
@@ -763,6 +792,7 @@
    "lat": 50.10704,
    "lon": 13.72462,
    "vaha": 2,
+   "poradi": 20,
    "zastavka": 8,
    "nazev": {
     "cs": "Hřbitov s kostelem Nejsvětější Trojice",
@@ -791,6 +821,7 @@
    "lat": 50.10888,
    "lon": 13.70981,
    "vaha": 2,
+   "poradi": 19,
    "zastavka": 5,
    "nazev": {
     "cs": "Kostel sv. Jiljí",
@@ -819,6 +850,7 @@
    "lat": 50.1058,
    "lon": 13.726,
    "vaha": 2,
+   "poradi": 6,
    "zastavka": 4,
    "nazev": {
     "cs": "Pivovar Rakovník",
@@ -847,6 +879,7 @@
    "lat": 50.10086,
    "lon": 13.73862,
    "vaha": 1,
+   "poradi": 21,
    "zastavka": 3,
    "nazev": {
     "cs": "Lexova vila",
@@ -875,6 +908,7 @@
    "lat": 50.03778,
    "lon": 13.8725,
    "vaha": 3,
+   "poradi": 1,
    "zastavka": 60,
    "nazev": {
     "cs": "Hrad Křivoklát",
@@ -909,6 +943,7 @@
    "lat": 50.04153,
    "lon": 13.92069,
    "vaha": 2,
+   "poradi": 9,
    "zastavka": 40,
    "nazev": {
     "cs": "Hamousův statek ve Zbečně",
@@ -937,6 +972,7 @@
    "lat": 50.0493,
    "lon": 13.8919,
    "vaha": 2,
+   "poradi": 8,
    "zastavka": 20,
    "nazev": {
     "cs": "Přírodní rezervace Brdatka",
@@ -965,6 +1001,7 @@
    "lat": 50.06475,
    "lon": 13.93483,
    "vaha": 2,
+   "poradi": 7,
    "zastavka": 15,
    "nazev": {
     "cs": "Přehrada Klíčava",
@@ -992,6 +1029,7 @@
    "lat": 49.97333,
    "lon": 13.78972,
    "vaha": 3,
+   "poradi": 6,
    "zastavka": 30,
    "nazev": {
     "cs": "Zřícenina hradu Týřov",
@@ -1020,6 +1058,7 @@
    "lat": 49.96451,
    "lon": 13.76582,
    "vaha": 2,
+   "poradi": 5,
    "zastavka": 30,
    "nazev": {
     "cs": "Památník Joachima Barranda, Skryje",
@@ -1048,6 +1087,7 @@
    "lat": 50.01717,
    "lon": 13.63936,
    "vaha": 3,
+   "poradi": 4,
    "zastavka": 40,
    "nazev": {
     "cs": "Hrad Krakovec",
@@ -1076,6 +1116,7 @@
    "lat": 50.03263,
    "lon": 13.83716,
    "vaha": 2,
+   "poradi": 10,
    "zastavka": 15,
    "nazev": {
     "cs": "Rozhledna Velká Buková",
@@ -1103,6 +1144,7 @@
    "lat": 50.05942,
    "lon": 13.72547,
    "vaha": 2,
+   "poradi": 13,
    "zastavka": 15,
    "nazev": {
     "cs": "Rozhledna Senecká hora",
@@ -1131,6 +1173,7 @@
    "lat": 50.13004,
    "lon": 13.69698,
    "vaha": 2,
+   "poradi": 12,
    "zastavka": 20,
    "nazev": {
     "cs": "Zámek Olešná",
@@ -1159,6 +1202,7 @@
    "lat": 50.14582,
    "lon": 13.77572,
    "vaha": 3,
+   "poradi": 2,
    "zastavka": 60,
    "nazev": {
     "cs": "Železniční muzeum Lužná",
@@ -1187,6 +1231,7 @@
    "lat": 50.17377,
    "lon": 13.77039,
    "vaha": 2,
+   "poradi": 3,
    "zastavka": 15,
    "nazev": {
     "cs": "Pivovar Krušovice",
@@ -1215,6 +1260,7 @@
    "lat": 50.15741,
    "lon": 13.88048,
    "vaha": 2,
+   "poradi": 18,
    "zastavka": 15,
    "nazev": {
     "cs": "Rozhledna Mackova hora",
@@ -1243,6 +1289,7 @@
    "lat": 50.15274,
    "lon": 13.90246,
    "vaha": 1,
+   "poradi": 15,
    "zastavka": 30,
    "nazev": {
     "cs": "Muzeum Nové Strašecí",
@@ -1271,6 +1318,7 @@
    "lat": 50.22386,
    "lon": 13.69576,
    "vaha": 3,
+   "poradi": 14,
    "zastavka": 30,
    "nazev": {
     "cs": "Kounovské kamenné řady",
@@ -1299,6 +1347,7 @@
    "lat": 50.21472,
    "lon": 13.71442,
    "vaha": 2,
+   "poradi": 16,
    "zastavka": 20,
    "nazev": {
     "cs": "Zřícenina hradu Džbán",
@@ -1327,6 +1376,7 @@
    "lat": 50.24111,
    "lon": 13.71139,
    "vaha": 2,
+   "poradi": 17,
    "zastavka": 20,
    "nazev": {
     "cs": "Zřícenina hradu Pravda",
@@ -1355,6 +1405,7 @@
    "lat": 50.13568,
    "lon": 13.60382,
    "vaha": 1,
+   "poradi": 11,
    "zastavka": 10,
    "nazev": {
     "cs": "Kolešovka",
@@ -1382,6 +1433,7 @@
    "lat": 50.07095,
    "lon": 13.51202,
    "vaha": 2,
+   "poradi": 19,
    "zastavka": 15,
    "nazev": {
     "cs": "Lovecký zámeček Svatý Hubert",
@@ -1410,6 +1462,7 @@
    "lat": 50.1323,
    "lon": 13.4956,
    "vaha": 2,
+   "poradi": 20,
    "zastavka": 15,
    "nazev": {
     "cs": "Rozhledna Tobiášův vrch",

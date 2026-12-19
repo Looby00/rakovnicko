@@ -79,6 +79,11 @@ async function spust() {
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
     navigator.serviceWorker.register("sw.js").catch(() => {});
   }
+
+  // Kdo už polohu dřív povolil, uvidí vzdálenosti od sebe hned, bez dalšího klepnutí.
+  navigator.permissions?.query({ name: "geolocation" })
+    .then((p) => { if (p.state === "granted" && stav.sledovani == null) prepniPolohu({ tise: true }); })
+    .catch(() => {});
 }
 
 // ---------- mapa ----------
@@ -551,24 +556,33 @@ function blizko() {
 }
 
 function poradiVzdalenosti(m) {
-  if (blizko()) return vzdalenostOdMe(m);
-  return m.odStartu?.metry ?? 0;
+  if (stav.poloha) return vzdalenostOdMe(m);
+  return odStartu(m)?.metry ?? 0;
+}
+
+// Vzdálenost od infocentra: z tabulky tras, a kde chybí, odhad vzdušnou čarou s přirážkou na zatáčky.
+function odStartu(m) {
+  if (m.odStartu) return m.odStartu;
+  const s = stav.data.start, r = Math.PI / 180;
+  const x = (m.lon - s.lon) * r * Math.cos(((m.lat + s.lat) / 2) * r), y = (m.lat - s.lat) * r;
+  const metry = Math.sqrt(x * x + y * y) * 6371000 * 1.3;
+  return { rezim: m.oblast === "mesto" ? "pesky" : "kolo", metry };
 }
 
 function textVzdalenosti(m, dlouhy = false) {
-  if (blizko()) {
+  if (stav.poloha) {
     const d = delka(vzdalenostOdMe(m));
     return dlouhy ? t("odVasDelka", d) : d;
   }
-  if (!m.odStartu) return "";
-  const d = delka(m.odStartu.metry);
-  return dlouhy ? t("odStartu", d, m.odStartu.rezim === "kolo") : d;
+  const o = odStartu(m);
+  const d = delka(o.metry);
+  return dlouhy ? t("odStartu", d, o.rezim === "kolo") : d;
 }
 
 function vykresliSeznam() {
   const vyber = stav.mista
     .filter((m) => m.oblast === stav.oblast && (!stav.filtr || m.kat === stav.filtr))
-    .sort((a, b) => poradiVzdalenosti(a) - poradiVzdalenosti(b));
+    .sort((a, b) => (a.poradi ?? 999) - (b.poradi ?? 999) || poradiVzdalenosti(a) - poradiVzdalenosti(b));
   if (!vyber.length) {
     $("#seznam").innerHTML = `<li class="prazdno">${esc(t("nicNenalezeno"))}</li>`;
     return;
@@ -634,9 +648,14 @@ function prehravacHtml(m) {
 }
 
 function vykresliStart(m) {
+  const f = m.foto;
   $("#pohled-detail").innerHTML = `<article class="posuvnik" aria-labelledby="detail-nazev">
+    ${f ? `<div class="detail-foto">
+      <img src="media/foto/${f.soubor}.webp" alt="${esc(z(m.nazev))}" decoding="async">
+      ${zpetHtml()}
+    </div>` : ""}
     <div class="detail-telo">
-      <button class="tlacitko maly" type="button" data-akce="zpet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg>${esc(t("zpet"))}</button>
+      ${f ? "" : `<button class="tlacitko maly" type="button" data-akce="zpet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg>${esc(t("zpet"))}</button>`}
       <h2 id="detail-nazev" tabindex="-1">${esc(z(m.nazev))}</h2>
       <ul class="stitky"><li class="stitek">${esc(m.adresa)}</li></ul>
       <p class="detail-text">${esc(z(m.text))}</p>
@@ -644,6 +663,7 @@ function vykresliStart(m) {
         <a class="tlacitko hlavni" href="${navigaceUrl(m)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 20 4l-7.5 16-1.8-6.7z"/></svg>${esc(t("navigovat"))}</a>
         <button class="tlacitko" type="button" data-akce="na-mape">${esc(t("naMape"))}</button>
       </div>
+      ${f ? `<p class="zdroj">${esc(t("foto"))}: ${odkazAutora(f)}, ${licenceHtml(f)}, Wikimedia Commons.</p>` : ""}
     </div>
   </article>`;
 }
@@ -777,9 +797,10 @@ function zalozSrovnani(sr) {
   nastav(50);
 }
 
+// Zpět vede vždy na seznam míst (z průvodce okruhem zpět do průvodce), ne na předchozí místo.
 function zpet() {
-  if (history.state?.misto || history.state?.info) history.back();
-  else zavriPohled();
+  zavriPohled();
+  if (stav.pohled === "hlavni" && stav.zalozka !== "mista") prepniZalozku("mista");
 }
 
 function zavriPohled() {
@@ -1023,7 +1044,7 @@ function vykresliInfo() {
 
 // ---------- poloha ----------
 
-function prepniPolohu() {
+function prepniPolohu({ tise = false } = {}) {
   const tl = $("#poloha");
   if (stav.sledovani != null) {
     navigator.geolocation.clearWatch(stav.sledovani);
@@ -1050,7 +1071,8 @@ function prepniPolohu() {
       }
       if (prvni) {
         prvni = false;
-        if (blizko()) mapa.flyTo({ center: stav.poloha, zoom: Math.max(mapa.getZoom(), 15), padding: okraje(), duration: POHYB() ? 900 : 0 });
+        if (tise) { /* poloha zapnutá sama při startu, mapa zůstane, kde je */ }
+        else if (blizko()) mapa.flyTo({ center: stav.poloha, zoom: Math.max(mapa.getZoom(), 15), padding: okraje(), duration: POHYB() ? 900 : 0 });
         else zprava(t("polohaDaleko"));
       }
       vykresliSeznam();
