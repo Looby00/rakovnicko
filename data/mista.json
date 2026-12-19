@@ -101,7 +101,7 @@
    "lat": 50.10475,
    "lon": 13.72745,
    "vaha": 1,
-   "poradi": 22,
+   "poradi": 24,
    "zastavka": 3,
    "nazev": {
     "cs": "Měšťanský dům čp. 54",
@@ -129,7 +129,7 @@
    "lat": 50.10485,
    "lon": 13.72752,
    "vaha": 1,
-   "poradi": 23,
+   "poradi": 25,
    "zastavka": 3,
    "nazev": {
     "cs": "Měšťanský dům čp. 55",
@@ -148,7 +148,22 @@
    },
    "zdroje": [
     "https://pamatkovykatalog.cz/"
-   ]
+   ],
+   "kdysi": {
+    "soubor": "dum-husovo-55",
+    "w": 1000,
+    "h": 1220,
+    "obdobi": {
+     "cs": "kresba renesanční podoby před přestavbou v 80. letech 19. století",
+     "en": "drawing of the Renaissance front before the 1880s rebuilding"
+    },
+    "stary": {
+     "autor": "z archivu Jiřího Petrboka"
+    },
+    "dnes": {
+     "autor": "Google Street View"
+    }
+   }
   },
   {
    "id": "dum-vysoka-81",
@@ -157,7 +172,7 @@
    "lat": 50.10505,
    "lon": 13.72774,
    "vaha": 1,
-   "poradi": 24,
+   "poradi": 26,
    "zastavka": 3,
    "nazev": {
     "cs": "Měšťanský dům čp. 81",
@@ -185,7 +200,7 @@
    "lat": 50.10538,
    "lon": 13.72802,
    "vaha": 1,
-   "poradi": 25,
+   "poradi": 27,
    "zastavka": 3,
    "nazev": {
     "cs": "Měšťanský dům čp. 83",
@@ -205,6 +220,47 @@
    "zdroje": [
     "https://pamatkovykatalog.cz/"
    ]
+  },
+  {
+   "id": "dum-frantiska-otty",
+   "oblast": "mesto",
+   "kat": "pamatky",
+   "lat": 50.10441,
+   "lon": 13.73185,
+   "vaha": 2,
+   "zastavka": 3,
+   "nazev": {
+    "cs": "Dům Františka Otty",
+    "en": "František Otta's House"
+   },
+   "text": {
+    "cs": "V domě čp. 124 na Husově náměstí žil mydlář František Otta (1848–1939) s rodinou a v přízemí měl obchod s mýdly a toaletními potřebami. Jeho jméno z keramických písmen zdobí průčelí dodnes. Do Rakovníka přišel v roce 1875 a začínal v pronajaté dílně v domě čp. 117 o kus dál na náměstí. V roce 1901 zahájila provoz jeho továrna za železniční tratí. Pod vedením synů z ní vyrostl druhý největší výrobce mýdla v meziválečném Československu, dnešní Rakona. Firmu proslavilo mýdlo s rakem a vtipné reklamy, na kterých pracoval i Josef Lada. V roce 1910 se Otta stal starostou města.",
+    "en": "Soap maker František Otta (1848–1939) lived with his family in house No. 124 on Hus Square and ran a shop selling soap and toiletries on the ground floor. His name in ceramic letters still decorates the front. He came to Rakovník in 1875 and started out in a rented workshop in house No. 117, a little further along the square. His factory beyond the railway opened in 1901. Under his sons it grew into the second largest soap maker in interwar Czechoslovakia, today's Rakona. The firm became famous for its soap stamped with a crayfish and for witty advertising, some of it by Josef Lada. In 1910 Otta became mayor of the town."
+   },
+   "foto": {
+    "soubor": "dum-frantiska-otty",
+    "autor": "Google Street View"
+   },
+   "zdroje": [
+    "https://www.infocentrum-rakovnik.cz/mesto-rakovnik/rakovnicka-11/stopy-frantiska-otty/",
+    "https://rakovnicky.denik.cz/zpravy_region/frantisek-otta-venoval-rakovniku-pres-pul-stoleti-zivota-20200420.html"
+   ],
+   "kdysi": {
+    "soubor": "dum-frantiska-otty",
+    "w": 1000,
+    "h": 1049,
+    "obdobi": {
+     "cs": "přelom 19. a 20. století, s Ottovým mydlářstvím (odhad)",
+     "en": "around 1900, with Otta's soap shop (estimate)"
+    },
+    "stary": {
+     "autor": "z archivu Jiřího Petrboka"
+    },
+    "dnes": {
+     "autor": "Google Street View"
+    }
+   },
+   "poradi": 14
   },
   {
    "id": "radnice",
@@ -335,6 +391,21 @@
      "soubor": "media/audio/kostel-sv-bartolomeje.mp3",
      "delka": 39
     }
+   },
+   "kdysi": {
+    "soubor": "kostel-sv-bartolomeje",
+    "w": 1200,
+    "h": 1709,
+    "obdobi": {
+     "cs": "2. polovina 19. století, před novogotickou úpravou (odhad)",
+     "en": "second half of the 19th century, before the Neo-Gothic restoration (estimate)"
+    },
+    "stary": {
+     "autor": "z archivu Jiřího Petrboka"
+    },
+    "dnes": {
+     "autor": "zaslal Jiří Petrbok"
+    }
    }
   },
   {
@@ -392,7 +463,7 @@
    "lat": 50.10361,
    "lon": 13.73301,
    "vaha": 2,
-   "poradi": 18,
+   "poradi": 20,
    "zastavka": 4,
    "nazev": {
     "cs": "Pieta z rakovnické mozaiky",
@@ -450,21 +521,21 @@
    },
    "kdysi": {
     "soubor": "prazska-brana",
-    "w": 1600,
-    "h": 1232,
+    "w": 1200,
+    "h": 1544,
     "obdobi": {
-     "cs": "AI rekonstrukce podoby brány v 16. až 17. století",
-     "en": "AI reconstruction of the gate as it may have looked in the 16th–17th century"
+     "cs": "kolem roku 1900 (odhad)",
+     "en": "around 1900 (estimate)"
     },
     "stary": {
-     "autor": "Jiří Petrbok za pomocí AI"
+     "autor": "z archivu Jiřího Petrboka"
     },
     "dnes": {
      "autor": "ŠJů",
      "rok": "2021",
-     "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Tyr%C5%A1ova,_muzeum_a_Pra%C5%BEsk%C3%A1_br%C3%A1na.jpg",
+     "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Pra%C5%BEsk%C3%A1_br%C3%A1na_(02).jpg",
      "licence": "CC BY 4.0",
-     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/deed.cs"
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
     }
    }
   },
@@ -504,7 +575,7 @@
    "lat": 50.10435,
    "lon": 13.73321,
    "vaha": 1,
-   "poradi": 14,
+   "poradi": 16,
    "zastavka": 3,
    "nazev": {
     "cs": "Gymnázium Zikmunda Wintra",
@@ -532,7 +603,7 @@
    "lat": 50.10455,
    "lon": 13.73411,
    "vaha": 2,
-   "poradi": 17,
+   "poradi": 19,
    "zastavka": 5,
    "nazev": {
     "cs": "Roubenka Lechnýřovna",
@@ -617,7 +688,63 @@
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/pamatky-1/",
     "https://cs.wikipedia.org/wiki/Samsonův_dům"
-   ]
+   ],
+   "kdysi": {
+    "soubor": "dum-u-samsona",
+    "w": 1200,
+    "h": 797,
+    "obdobi": {
+     "cs": "přelom 19. a 20. století, ještě bez odkrytých sgrafit (odhad)",
+     "en": "around 1900, before the sgraffito was uncovered (estimate)"
+    },
+    "stary": {
+     "autor": "z archivu Jiřího Petrboka"
+    },
+    "dnes": {
+     "autor": "zaslal Jiří Petrbok"
+    }
+   }
+  },
+  {
+   "id": "byvale-ghetto",
+   "oblast": "mesto",
+   "kat": "pamatky",
+   "lat": 50.10603,
+   "lon": 13.73004,
+   "vaha": 2,
+   "zastavka": 5,
+   "nazev": {
+    "cs": "Bývalé židovské ghetto",
+    "en": "Former Jewish quarter"
+   },
+   "text": {
+    "cs": "Židé jsou v Rakovníku doloženi od roku 1441. Od 17. století se jejich domy soustředily v severní části starého města kolem synagogy, v okolí ulic Vysoká, V Brance, Grillova a U Hluboké studny. Barokní synagoga z roku 1763 slouží dnes jako koncertní síň a s bývalým obecním domem patří k Rabasově galerii. Po zrušení omezení pobytu v roce 1848 tu žilo asi 30 rodin. Za okupace byli rakovničtí Židé v roce 1942 deportováni do Terezína a většina z nich zahynula. Ke čtvrti patří i renesanční dům U Samsona. Historický i dnešní snímek jsou pořízené od letního kina.",
+    "en": "Jews are recorded in Rakovník from 1441. From the 17th century their houses clustered in the northern part of the old town around the synagogue, near Vysoká, V Brance, Grillova and U Hluboké studny streets. The Baroque synagogue of 1763 is now a concert hall and, together with the former community house, belongs to the Rabas Gallery. After residence restrictions were lifted in 1848, about 30 families lived here. During the occupation, in 1942, the Jews of Rakovník were deported to Terezín, and most of them were murdered. Samson House also stands in the quarter. Both the historical and the present-day photo were taken from the open-air cinema."
+   },
+   "foto": {
+    "soubor": "byvale-ghetto",
+    "autor": "zaslal Jiří Petrbok"
+   },
+   "zdroje": [
+    "https://jguideeurope.org/en/region/czech-republic/bohemia/rakovnik/",
+    "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/pamatky-1/"
+   ],
+   "kdysi": {
+    "soubor": "byvale-ghetto",
+    "w": 1200,
+    "h": 1138,
+    "obdobi": {
+     "cs": "počátek 20. století (odhad)",
+     "en": "early 20th century (estimate)"
+    },
+    "stary": {
+     "autor": "z archivu Jiřího Petrboka"
+    },
+    "dnes": {
+     "autor": "zaslal Jiří Petrbok"
+    }
+   },
+   "poradi": 12
   },
   {
    "id": "rabasova-galerie",
@@ -655,7 +782,7 @@
    "lat": 50.0993,
    "lon": 13.7438,
    "vaha": 2,
-   "poradi": 16,
+   "poradi": 18,
    "zastavka": 8,
    "nazev": {
     "cs": "Židovský hřbitov",
@@ -684,7 +811,7 @@
    "lat": 50.10213,
    "lon": 13.73308,
    "vaha": 2,
-   "poradi": 12,
+   "poradi": 13,
    "zastavka": 3,
    "nazev": {
     "cs": "Sokolovna",
@@ -735,7 +862,7 @@
    "lat": 50.10278,
    "lon": 13.7314,
    "vaha": 1,
-   "poradi": 13,
+   "poradi": 15,
    "zastavka": 3,
    "nazev": {
     "cs": "Tylovo divadlo",
@@ -763,7 +890,7 @@
    "lat": 50.1024,
    "lon": 13.7346,
    "vaha": 2,
-   "poradi": 15,
+   "poradi": 17,
    "zastavka": 8,
    "nazev": {
     "cs": "Čermákovy sady",
@@ -792,7 +919,7 @@
    "lat": 50.10704,
    "lon": 13.72462,
    "vaha": 2,
-   "poradi": 20,
+   "poradi": 22,
    "zastavka": 8,
    "nazev": {
     "cs": "Hřbitov s kostelem Nejsvětější Trojice",
@@ -821,7 +948,7 @@
    "lat": 50.10888,
    "lon": 13.70981,
    "vaha": 2,
-   "poradi": 19,
+   "poradi": 21,
    "zastavka": 5,
    "nazev": {
     "cs": "Kostel sv. Jiljí",
@@ -879,7 +1006,7 @@
    "lat": 50.10086,
    "lon": 13.73862,
    "vaha": 1,
-   "poradi": 21,
+   "poradi": 23,
    "zastavka": 3,
    "nazev": {
     "cs": "Lexova vila",

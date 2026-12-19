@@ -663,7 +663,7 @@ function vykresliStart(m) {
         <a class="tlacitko hlavni" href="${navigaceUrl(m)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 20 4l-7.5 16-1.8-6.7z"/></svg>${esc(t("navigovat"))}</a>
         <button class="tlacitko" type="button" data-akce="na-mape">${esc(t("naMape"))}</button>
       </div>
-      ${f ? `<p class="zdroj">${esc(t("foto"))}: ${odkazAutora(f)}, ${licenceHtml(f)}, Wikimedia Commons.</p>` : ""}
+      ${f ? `<p class="zdroj">${esc(t("foto"))}: ${kreditFotky(f)}.</p>` : ""}
     </div>
   </article>`;
 }
@@ -690,7 +690,7 @@ function vykresliDetail(m) {
         <a class="tlacitko hlavni" href="${navigaceUrl(m)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 20 4l-7.5 16-1.8-6.7z"/></svg>${esc(t("navigovat"))}</a>
         <button class="tlacitko" type="button" data-akce="na-mape">${esc(t("naMape"))}</button>
       </div>
-      <p class="zdroj">${m.kdysi ? kreditySrovnani(m.kdysi) : `${esc(t("foto"))}: ${odkazAutora(f)}, ${licenceHtml(f)}, Wikimedia Commons.`} ${esc(t("zdroje"))}: ${zdroje}.</p>
+      <p class="zdroj">${m.kdysi ? kreditySrovnani(m.kdysi) : `${esc(t("foto"))}: ${kreditFotky(f)}.`} ${esc(t("zdroje"))}: ${zdroje}.</p>
     </div>
   </article>`;
   if (m.kdysi) zalozSrovnani($("#pohled-detail .srovnani"));
@@ -712,9 +712,17 @@ function odkazAutora(f) {
   return f.zdroj ? `<a href="${f.zdroj}" target="_blank" rel="noopener">${esc(f.autor)}</a>` : esc(f.autor);
 }
 
+function zCommons(f) {
+  return f.zdroj && f.zdroj.includes("wikimedia.org") ? "Wikimedia Commons" : "";
+}
+
+function kreditFotky(f) {
+  return [odkazAutora(f), licenceHtml(f), zCommons(f)].filter(Boolean).join(", ");
+}
+
 function kreditySrovnani(k) {
   const stary = [odkazAutora(k.stary), k.stary.rok, licenceHtml(k.stary)].filter(Boolean).join(", ");
-  const dnes = [odkazAutora(k.dnes), k.dnes.rok, licenceHtml(k.dnes), "Wikimedia Commons"].filter(Boolean).join(", ");
+  const dnes = [odkazAutora(k.dnes), k.dnes.rok, licenceHtml(k.dnes), zCommons(k.dnes)].filter(Boolean).join(", ");
   return `${esc(t("historickySnimek"))}: ${stary}. ${esc(t("dnesniSnimek"))}: ${dnes}.`;
 }
 
@@ -1031,7 +1039,7 @@ function otevriInfo() {
 }
 
 function vykresliInfo() {
-  const fotky = stav.mista.map((m) => `<li>${esc(z(m.nazev))}: <a href="${m.foto.zdroj}" target="_blank" rel="noopener">${esc(m.foto.autor)}</a>, ${esc(m.foto.licence)}${m.kdysi ? `; ${kreditySrovnani(m.kdysi)}` : ""}</li>`).join("");
+  const fotky = stav.mista.map((m) => `<li>${esc(z(m.nazev))}: ${kreditFotky(m.foto)}${m.kdysi ? `; ${kreditySrovnani(m.kdysi)}` : ""}</li>`).join("");
   $("#pohled-info").innerHTML = `<div class="posuvnik"><div class="info">
     <button class="tlacitko" type="button" data-akce="zpet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg>${esc(t("zpet"))}</button>
     <h2 id="info-nazev" tabindex="-1">${esc(t("oAplikaciNadpis"))}</h2>
