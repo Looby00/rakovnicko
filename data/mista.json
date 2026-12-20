@@ -92,6 +92,21 @@
      "soubor": "media/audio/husovo-namesti.mp3",
      "delka": 47
     }
+   },
+   "kdysi": {
+    "soubor": "husovo-namesti",
+    "w": 1200,
+    "h": 677,
+    "obdobi": {
+     "cs": "přelom 19. a 20. století",
+     "en": "turn of the 19th and 20th century"
+    },
+    "stary": {
+     "autor": "archiv Muzea T. G. M. Rakovník"
+    },
+    "dnes": {
+     "autor": "zaslal Jiří Petrbok"
+    }
    }
   },
   {
@@ -120,7 +135,13 @@
    },
    "zdroje": [
     "https://pamatkovykatalog.cz/"
-   ]
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/dum-husovo-54.mp3",
+     "delka": 23
+    }
+   }
   },
   {
    "id": "dum-husovo-55",
@@ -163,6 +184,12 @@
     "dnes": {
      "autor": "Google Street View"
     }
+   },
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/dum-husovo-55.mp3",
+     "delka": 24
+    }
    }
   },
   {
@@ -191,7 +218,13 @@
    },
    "zdroje": [
     "https://pamatkovykatalog.cz/"
-   ]
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/dum-vysoka-81.mp3",
+     "delka": 25
+    }
+   }
   },
   {
    "id": "dum-vysoka-83",
@@ -219,7 +252,13 @@
    },
    "zdroje": [
     "https://pamatkovykatalog.cz/"
-   ]
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/dum-vysoka-83.mp3",
+     "delka": 17
+    }
+   }
   },
   {
    "id": "dum-frantiska-otty",
@@ -260,7 +299,13 @@
      "autor": "Google Street View"
     }
    },
-   "poradi": 14
+   "poradi": 14,
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/dum-frantiska-otty.mp3",
+     "delka": 52
+    }
+   }
   },
   {
    "id": "radnice",
@@ -292,21 +337,23 @@
    ],
    "kdysi": {
     "soubor": "radnice",
-    "w": 1200,
-    "h": 1695,
+    "w": 1000,
+    "h": 1979,
     "obdobi": {
-     "cs": "AI rekonstrukce podoby radnice v 18. století",
-     "en": "AI reconstruction of the town hall as it may have looked in the 18th century"
+     "cs": "AI rekonstrukce: radnice na počátku 19. století",
+     "en": "AI reconstruction: the town hall in the early 19th century"
     },
     "stary": {
      "autor": "Jiří Petrbok za pomocí AI"
     },
     "dnes": {
-     "autor": "H2k4",
-     "rok": "2010",
-     "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_radnice.JPG",
-     "licence": "CC BY-SA 3.0",
-     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+     "autor": "zaslal Jiří Petrbok"
+    }
+   },
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/radnice.mp3",
+     "delka": 26
     }
    }
   },
@@ -355,6 +402,12 @@
      "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovnik,_souso%C5%A1%C3%AD_Panny_Marie_Dm13972-2-2724_IMG_2804_2022-08-02_19.52.jpg",
      "licence": "CC BY-SA 4.0",
      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   },
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/mariansky-sloup.mp3",
+     "delka": 28
     }
    }
   },
@@ -454,6 +507,12 @@
      "licence": "CC BY-SA 4.0",
      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
+   },
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/zvonice.mp3",
+     "delka": 27
+    }
    }
   },
   {
@@ -482,7 +541,13 @@
    },
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/rakovnicka-11/pieta/"
-   ]
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/pieta.mp3",
+     "delka": 37
+    }
+   }
   },
   {
    "id": "prazska-brana",
@@ -521,8 +586,8 @@
    },
    "kdysi": {
     "soubor": "prazska-brana",
-    "w": 1200,
-    "h": 1544,
+    "w": 1000,
+    "h": 1752,
     "obdobi": {
      "cs": "kolem roku 1900 (odhad)",
      "en": "around 1900 (estimate)"
@@ -531,11 +596,7 @@
      "autor": "z archivu Jiřího Petrboka"
     },
     "dnes": {
-     "autor": "ŠJů",
-     "rok": "2021",
-     "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Pra%C5%BEsk%C3%A1_br%C3%A1na_(02).jpg",
-     "licence": "CC BY 4.0",
-     "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+     "autor": "zaslal Jiří Petrbok"
     }
    }
   },
@@ -566,7 +627,13 @@
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/rakovnicka-11/muzeum/",
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/pamatky-1/"
-   ]
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/muzeum-tgm.mp3",
+     "delka": 45
+    }
+   }
   },
   {
    "id": "gymnazium",
@@ -594,7 +661,13 @@
    },
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/rakovnicka-11/gymnazium/"
-   ]
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/gymnazium.mp3",
+     "delka": 38
+    }
+   }
   },
   {
    "id": "lechnyrovna",
@@ -623,7 +696,31 @@
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/roubenka-lechnyrovna/",
     "https://cs.wikipedia.org/wiki/Lechnýřovna"
-   ]
+   ],
+   "kdysi": {
+    "soubor": "lechnyrovna",
+    "w": 1200,
+    "h": 802,
+    "obdobi": {
+     "cs": "rok neznámý",
+     "en": "year unknown"
+    },
+    "stary": {
+     "autor": "z archivu Jiřího Petrboka"
+    },
+    "dnes": {
+     "autor": "Sovicka169",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk%2C_V_Hradb%C3%A1ch_185.jpg"
+    }
+   },
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/lechnyrovna.mp3",
+     "delka": 35
+    }
+   }
   },
   {
    "id": "vysoka-brana",
@@ -703,6 +800,12 @@
     "dnes": {
      "autor": "zaslal Jiří Petrbok"
     }
+   },
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/dum-u-samsona.mp3",
+     "delka": 25
+    }
    }
   },
   {
@@ -744,7 +847,13 @@
      "autor": "zaslal Jiří Petrbok"
     }
    },
-   "poradi": 12
+   "poradi": 12,
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/byvale-ghetto.mp3",
+     "delka": 47
+    }
+   }
   },
   {
    "id": "rabasova-galerie",
@@ -773,7 +882,13 @@
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/rakovnicka-11/rabasova-galerie/",
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/pamatky-1/"
-   ]
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/rabasova-galerie.mp3",
+     "delka": 39
+    }
+   }
   },
   {
    "id": "zidovsky-hrbitov",
@@ -802,7 +917,13 @@
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/pamatky-1/",
     "https://cs.wikipedia.org/wiki/Židovský_hřbitov_v_Rakovníku"
-   ]
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/zidovsky-hrbitov.mp3",
+     "delka": 26
+    }
+   }
   },
   {
    "id": "sokolovna",
@@ -853,6 +974,12 @@
      "licence": "CC BY 4.0",
      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/deed.cs"
     }
+   },
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/sokolovna.mp3",
+     "delka": 39
+    }
    }
   },
   {
@@ -881,7 +1008,28 @@
    },
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/pamatky-1/"
-   ]
+   ],
+   "kdysi": {
+    "soubor": "tylovo-divadlo",
+    "w": 1170,
+    "h": 750,
+    "obdobi": {
+     "cs": "první polovina 20. století (odhad)",
+     "en": "first half of the 20th century (estimate)"
+    },
+    "stary": {
+     "autor": "z archivu Jiřího Petrboka"
+    },
+    "dnes": {
+     "autor": "zaslal Jiří Petrbok"
+    }
+   },
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/tylovo-divadlo.mp3",
+     "delka": 29
+    }
+   }
   },
   {
    "id": "cermakovy-sady",
@@ -910,7 +1058,13 @@
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/pamatky-1/",
     "https://www.infocentrum-rakovnik.cz/rok-zikmunda-wintra/vylety-vychazky/"
-   ]
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/cermakovy-sady.mp3",
+     "delka": 34
+    }
+   }
   },
   {
    "id": "hrbitov-trojice",
@@ -939,7 +1093,13 @@
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/pamatky-1/",
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/rakovnicka-11/stopy-frantiska-otty/"
-   ]
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/hrbitov-trojice.mp3",
+     "delka": 41
+    }
+   }
   },
   {
    "id": "kostel-sv-jilji",
@@ -968,7 +1128,31 @@
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/pamatky-1/",
     "https://cs.wikipedia.org/wiki/Kostel_svatého_Jiljí_(Rakovník)"
-   ]
+   ],
+   "kdysi": {
+    "soubor": "kostel-sv-jilji",
+    "w": 1200,
+    "h": 548,
+    "obdobi": {
+     "cs": "AI rekonstrukce: bitva u kostela 1. 11. 1620",
+     "en": "AI reconstruction: the battle by the church, 1 November 1620"
+    },
+    "stary": {
+     "autor": "Jiří Petrbok za pomocí AI"
+    },
+    "dnes": {
+     "autor": "Kopecká Michaela",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "zdroj": "https://commons.wikimedia.org/wiki/File:Kostel_sv._Jilj%C3%AD_%28Rakovn%C3%ADk%29_pohled_jihov%C3%BDchodn%C3%AD.jpg"
+    }
+   },
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/kostel-sv-jilji.mp3",
+     "delka": 18
+    }
+   }
   },
   {
    "id": "pivovar-rakovnik",
@@ -989,15 +1173,18 @@
    },
    "foto": {
     "soubor": "pivovar-rakovnik",
-    "autor": "ŠJů",
-    "licence": "CC BY 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
-    "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk%2C_pivovar%2C_z_ul._Dukel._hrdin%C5%AF_%2801%29.jpg"
+    "autor": "zaslal Jiří Petrbok"
    },
    "zdroje": [
     "https://cs.wikipedia.org/wiki/Pivovar_Rakovník",
     "https://www.infocentrum-rakovnik.cz/volny-cas/tipy-na-vylety/"
-   ]
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/pivovar-rakovnik.mp3",
+     "delka": 28
+    }
+   }
   },
   {
    "id": "lexova-vila",
@@ -1026,7 +1213,13 @@
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/rakovnicka-11/sokolovna/",
     "https://cs.wikipedia.org/wiki/Lexova_vila"
-   ]
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/lexova-vila.mp3",
+     "delka": 26
+    }
+   }
   },
   {
    "id": "krivoklat",
@@ -1090,7 +1283,13 @@
    "zdroje": [
     "https://cs.wikipedia.org/wiki/Hamousův_statek",
     "https://www.infocentrum-rakovnik.cz/volny-cas/tipy-na-vylety/"
-   ]
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/hamousuv-statek.mp3",
+     "delka": 24
+    }
+   }
   },
   {
    "id": "brdatka",
@@ -1119,7 +1318,13 @@
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/okoli-mesta/naucne-stezky/",
     "https://cs.wikipedia.org/wiki/Brdatka"
-   ]
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/brdatka.mp3",
+     "delka": 20
+    }
+   }
   },
   {
    "id": "klicava",
@@ -1147,7 +1352,13 @@
    },
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/volny-cas/tipy-na-vylety/"
-   ]
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/klicava.mp3",
+     "delka": 17
+    }
+   }
   },
   {
    "id": "tyrov",
@@ -1176,7 +1387,13 @@
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/okoli-mesta/hrady-a-zamky/",
     "https://cs.wikipedia.org/wiki/Týřov"
-   ]
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/tyrov.mp3",
+     "delka": 29
+    }
+   }
   },
   {
    "id": "skryje",
@@ -1205,7 +1422,13 @@
    "zdroje": [
     "https://cs.wikipedia.org/wiki/Památník_Joachima_Barranda",
     "https://www.infocentrum-rakovnik.cz/volny-cas/tipy-na-vylety/"
-   ]
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/skryje.mp3",
+     "delka": 25
+    }
+   }
   },
   {
    "id": "krakovec",
@@ -1234,7 +1457,13 @@
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/okoli-mesta/hrady-a-zamky/",
     "https://cs.wikipedia.org/wiki/Krakovec_(hrad)"
-   ]
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/krakovec.mp3",
+     "delka": 38
+    }
+   }
   },
   {
    "id": "velka-bukova",
@@ -1262,7 +1491,13 @@
    },
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/okoli-mesta/rozhledny/"
-   ]
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/velka-bukova.mp3",
+     "delka": 29
+    }
+   }
   },
   {
    "id": "senecka-hora",
@@ -1291,7 +1526,13 @@
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/okoli-mesta/rozhledny/",
     "https://cs.wikipedia.org/wiki/Senecká_hora_(rozhledna)"
-   ]
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/senecka-hora.mp3",
+     "delka": 32
+    }
+   }
   },
   {
    "id": "olesna",
@@ -1320,7 +1561,13 @@
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/okoli-mesta/hrady-a-zamky/",
     "https://cs.wikipedia.org/wiki/Olešná_(zámek)"
-   ]
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/olesna.mp3",
+     "delka": 35
+    }
+   }
   },
   {
    "id": "luzna-muzeum",
@@ -1349,7 +1596,13 @@
    "zdroje": [
     "https://cs.wikipedia.org/wiki/Železniční_muzeum_Lužná_u_Rakovníka",
     "https://www.infocentrum-rakovnik.cz/volny-cas/tipy-na-vylety/"
-   ]
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/luzna-muzeum.mp3",
+     "delka": 20
+    }
+   }
   },
   {
    "id": "krusovice",
@@ -1378,7 +1631,13 @@
    "zdroje": [
     "https://cs.wikipedia.org/wiki/Královský_pivovar_Krušovice",
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/okoli-mesta/hrady-a-zamky/"
-   ]
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/krusovice.mp3",
+     "delka": 20
+    }
+   }
   },
   {
    "id": "mackova-hora",
@@ -1407,7 +1666,13 @@
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/okoli-mesta/rozhledny/",
     "https://cs.wikipedia.org/wiki/Mackova_hora_(rozhledna)"
-   ]
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/mackova-hora.mp3",
+     "delka": 35
+    }
+   }
   },
   {
    "id": "nove-straseci",
@@ -1436,7 +1701,13 @@
    "zdroje": [
     "https://cs.wikipedia.org/wiki/Muzeum_Nové_Strašecí",
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/okoli-mesta/naucne-stezky/"
-   ]
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/nove-straseci.mp3",
+     "delka": 20
+    }
+   }
   },
   {
    "id": "kounovske-rady",
@@ -1465,7 +1736,13 @@
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/okoli-mesta/naucne-stezky/",
     "https://cs.wikipedia.org/wiki/Kounovské_kamenné_řady"
-   ]
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/kounovske-rady.mp3",
+     "delka": 35
+    }
+   }
   },
   {
    "id": "dzban",
@@ -1494,7 +1771,13 @@
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/okoli-mesta/hrady-a-zamky/",
     "https://cs.wikipedia.org/wiki/Džbán_(hrad,_okres_Rakovník)"
-   ]
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/dzban.mp3",
+     "delka": 20
+    }
+   }
   },
   {
    "id": "pravda",
@@ -1523,7 +1806,13 @@
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/okoli-mesta/hrady-a-zamky/",
     "https://cs.wikipedia.org/wiki/Pravda_(hrad)"
-   ]
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/pravda.mp3",
+     "delka": 20
+    }
+   }
   },
   {
    "id": "kolesovka",
@@ -1551,7 +1840,13 @@
    },
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/volny-cas/tipy-na-vylety/"
-   ]
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/kolesovka.mp3",
+     "delka": 15
+    }
+   }
   },
   {
    "id": "svaty-hubert",
@@ -1580,7 +1875,13 @@
    "zdroje": [
     "https://cs.wikipedia.org/wiki/Svatý_Hubert_(zámek)",
     "https://www.infocentrum-rakovnik.cz/volny-cas/tipy-na-vylety/"
-   ]
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/svaty-hubert.mp3",
+     "delka": 21
+    }
+   }
   },
   {
    "id": "tobiasuv-vrch",
@@ -1608,7 +1909,13 @@
    },
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/okoli-mesta/rozhledny/"
-   ]
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/tobiasuv-vrch.mp3",
+     "delka": 21
+    }
+   }
   }
  ]
 }
